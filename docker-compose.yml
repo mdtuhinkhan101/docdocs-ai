@@ -1,0 +1,107 @@
+# Local development stack. Copy .env.example to .env first and set API_KEY.
+x-backend-env: &backend-env
+  DATABASE_URL: postgresql+psycopg://docai:${POSTGRES_PASSWORD:-docai}@db:5432/docai
+  REDIS_URL: redis://redis:6379/0
+  API_KEY: ${API_KEY:?Set API_KEY in .env (see .env.example)}
+  UPLOAD_DIR: /data/uploads
+  MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-100}
+  MAX_FILES_PER_REQUEST: ${MAX_FILES_PER_REQUEST:-20}
+  CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+  # Semantic search needs the image built with INSTALL_SEMANTIC=true; otherwise it reports "unavailable" and keyword search still works.
+  EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-sentence-transformers}
+  EMBEDDING_MODEL: ${EMBEDDING_MODEL:-sentence-transformers/all-MiniLM-L6-v2}
+  RATE_LIMIT_ENABLED: ${RATE_LIMIT_ENABLED:-true}
+  RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-300}
+  RATE_LIMIT_UPLOADS_PER_MINUTE: ${RATE_LIMIT_UPLOADS_PER_MINUTE:-20}
+  RATE_LIMIT_AUTH_FAILURES_PER_MINUTE: ${RATE_LIMIT_AUTH_FAILURES_PER_MINUTE:-10}
+  JOB_MAX_ATTEMPTS: ${JOB_MAX_ATTEMPTS:-3}
+  PROCESSING_STALE_SECONDS: ${PROCESSING_STALE_SECONDS:-900}
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: docai
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-docai}
+      POSTGRES_DB: docai
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docai -d docai"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build: ./backend
+    restart: unless-stopped
+    command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    environment: *backend-env
+    volumes:
+      - uploads:/data/uploads
+      - hfcache:/home/appuser/.cache/huggingface
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:  # liveness probe of the API itself (no authentication, exempt from rate limiting)
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health/live', timeout=3).status == 200 else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s  # includes the database migration that runs before uvicorn starts
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+
+  worker:
+    build: ./backend
+    restart: unless-stopped
+    command: python -m app.workers.run   # crash recovery on start-up and periodically, then the RQ worker
+    environment: *backend-env
+    volumes:
+      - uploads:/data/uploads
+      - hfcache:/home/appuser/.cache/huggingface
+    healthcheck:  # no HTTP port: ask Redis whether this container's RQ worker is registered and has a fresh heartbeat
+      test: ["CMD", "python", "-m", "app.workers.healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    depends_on:
+      api: {condition: service_healthy}   # the API runs the migrations; wait for them
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    environment:
+      API_KEY: ${API_KEY:?Set API_KEY in .env (see .env.example)}   # read by the server-side proxy only; never sent to the browser
+      BACKEND_URL: http://api:8000
+    ports:
+      - "127.0.0.1:3000:3000"   # localhost only: the app has NO login (see docs/SECURITY.md before changing this)
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    depends_on:
+      api: {condition: service_healthy}
+
+volumes:
+  pgdata:
+  uploads:
+  hfcache:
