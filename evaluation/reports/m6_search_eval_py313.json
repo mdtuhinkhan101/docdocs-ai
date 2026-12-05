@@ -1,0 +1,646 @@
+{
+  "python": "3.13.18",
+  "corpus": {
+    "invoices": 40,
+    "categories": 8,
+    "keyword_queries": 18,
+    "semantic_queries": 16
+  },
+  "keyword": {
+    "queries": 18,
+    "micro_precision": 1.0,
+    "micro_recall": 1.0,
+    "total_tp_fp_fn": [
+      29,
+      0,
+      0
+    ],
+    "per_query": [
+      {
+        "query": "cement",
+        "relevant": 3,
+        "returned": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "notebook",
+        "relevant": 2,
+        "returned": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "biryani",
+        "relevant": 2,
+        "returned": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "freight",
+        "relevant": 2,
+        "returned": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "gloves",
+        "relevant": 0,
+        "returned": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "licence",
+        "relevant": 1,
+        "returned": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "rent",
+        "relevant": 1,
+        "returned": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "Zenith",
+        "relevant": 2,
+        "returned": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "INV-2026-007",
+        "relevant": 1,
+        "returned": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": true
+      },
+      {
+        "query": "toner",
+        "relevant": 1,
+        "returned": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "SSD",
+        "relevant": 1,
+        "returned": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "Rotterdam",
+        "relevant": 2,
+        "returned": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "steel bars",
+        "relevant": 1,
+        "returned": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "cloud hosting",
+        "relevant": 3,
+        "returned": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "Zenith Trading",
+        "relevant": 2,
+        "returned": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "2026 014",
+        "relevant": 1,
+        "returned": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "elec",
+        "relevant": 3,
+        "returned": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      },
+      {
+        "query": "sanitiser",
+        "relevant": 1,
+        "returned": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_number_ranked_first": null
+      }
+    ],
+    "latency_http_inprocess": {
+      "n": 126,
+      "median_ms": 12.38,
+      "p95_ms": 16.53,
+      "max_ms": 28.91
+    }
+  },
+  "semantic_real_model": {
+    "status": "NOT RUN",
+    "provider": "sentence-transformers",
+    "reason": "sentence-transformers is not installed (ModuleNotFoundError: No module named 'sentence_transformers')"
+  },
+  "semantic_lexical_baseline_NOT_SEMANTIC": {
+    "status": "RUN",
+    "provider": "hashing",
+    "model": "hashing-384",
+    "is_semantic": false,
+    "model_load_seconds": 0.0,
+    "embedding": {
+      "invoices_embedded": 40,
+      "embedding_seconds": 0.01,
+      "wall_seconds_including_db_writes": 0.104,
+      "ms_per_invoice": 0.259,
+      "second_pass": {
+        "created": 0,
+        "updated": 0,
+        "unchanged": 40,
+        "removed_stale": 0,
+        "embedding_seconds": 0.0
+      },
+      "single_query_embedding_ms": {
+        "n": 8,
+        "median_ms": 0.04,
+        "p95_ms": 0.08,
+        "max_ms": 0.08
+      }
+    },
+    "metrics": {
+      "label": "hashing: hashing-384",
+      "queries": 16,
+      "relevant_per_query": 5,
+      "precision@1": 0.5625,
+      "precision@3": 0.4167,
+      "precision@5": 0.3,
+      "precision@10": 0.2062,
+      "recall@1": 0.1125,
+      "recall@3": 0.25,
+      "recall@5": 0.3,
+      "recall@10": 0.4125,
+      "mrr": 0.6375,
+      "per_query": [
+        {
+          "query": "computer equipment and peripherals",
+          "category": "it_hardware",
+          "top5": [
+            "INV-2026-017",
+            "INV-2026-019",
+            "INV-2026-004",
+            "INV-2026-037",
+            "INV-2026-008"
+          ],
+          "p@1": 0.0,
+          "r@1": 0.0,
+          "p@3": 0.333,
+          "r@3": 0.2,
+          "p@5": 0.2,
+          "r@5": 0.2,
+          "p@10": 0.1,
+          "r@10": 0.2,
+          "first_relevant_rank": 3
+        },
+        {
+          "query": "laptops and screens purchase",
+          "category": "it_hardware",
+          "top5": [
+            "INV-2026-005",
+            "INV-2026-037",
+            "INV-2026-007",
+            "INV-2026-036",
+            "INV-2026-031"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 0.333,
+          "r@3": 0.2,
+          "p@5": 0.2,
+          "r@5": 0.2,
+          "p@10": 0.2,
+          "r@10": 0.4,
+          "first_relevant_rank": 1
+        },
+        {
+          "query": "stationery and paper for the office",
+          "category": "office_supplies",
+          "top5": [
+            "INV-2026-037",
+            "INV-2026-022",
+            "INV-2026-010",
+            "INV-2026-012",
+            "INV-2026-026"
+          ],
+          "p@1": 0.0,
+          "r@1": 0.0,
+          "p@3": 0.333,
+          "r@3": 0.2,
+          "p@5": 0.2,
+          "r@5": 0.2,
+          "p@10": 0.1,
+          "r@10": 0.2,
+          "first_relevant_rank": 3
+        },
+        {
+          "query": "printing consumables",
+          "category": "office_supplies",
+          "top5": [
+            "INV-2026-039",
+            "INV-2026-028",
+            "INV-2026-035",
+            "INV-2026-036",
+            "INV-2026-031"
+          ],
+          "p@1": 0.0,
+          "r@1": 0.0,
+          "p@3": 0.0,
+          "r@3": 0.0,
+          "p@5": 0.0,
+          "r@5": 0.0,
+          "p@10": 0.0,
+          "r@10": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "query": "food and drinks for a corporate event",
+          "category": "catering",
+          "top5": [
+            "INV-2026-012",
+            "INV-2026-008",
+            "INV-2026-037",
+            "INV-2026-014",
+            "INV-2026-009"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 0.333,
+          "r@3": 0.2,
+          "p@5": 0.4,
+          "r@5": 0.4,
+          "p@10": 0.3,
+          "r@10": 0.6,
+          "first_relevant_rank": 1
+        },
+        {
+          "query": "meals for guests",
+          "category": "catering",
+          "top5": [
+            "INV-2026-014",
+            "INV-2026-013",
+            "INV-2026-035",
+            "INV-2026-037",
+            "INV-2026-017"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 0.667,
+          "r@3": 0.4,
+          "p@5": 0.4,
+          "r@5": 0.4,
+          "p@10": 0.2,
+          "r@10": 0.4,
+          "first_relevant_rank": 1
+        },
+        {
+          "query": "building materials",
+          "category": "construction",
+          "top5": [
+            "INV-2026-039",
+            "INV-2026-038",
+            "INV-2026-005",
+            "INV-2026-031",
+            "INV-2026-036"
+          ],
+          "p@1": 0.0,
+          "r@1": 0.0,
+          "p@3": 0.0,
+          "r@3": 0.0,
+          "p@5": 0.0,
+          "r@5": 0.0,
+          "p@10": 0.1,
+          "r@10": 0.2,
+          "first_relevant_rank": 10
+        },
+        {
+          "query": "cement and steel for a construction site",
+          "category": "construction",
+          "top5": [
+            "INV-2026-017",
+            "INV-2026-016",
+            "INV-2026-019",
+            "INV-2026-022",
+            "INV-2026-037"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 1.0,
+          "r@3": 0.6,
+          "p@5": 0.6,
+          "r@5": 0.6,
+          "p@10": 0.3,
+          "r@10": 0.6,
+          "first_relevant_rank": 1
+        },
+        {
+          "query": "shipping and freight costs",
+          "category": "logistics",
+          "top5": [
+            "INV-2026-035",
+            "INV-2026-011",
+            "INV-2026-021",
+            "INV-2026-017",
+            "INV-2026-036"
+          ],
+          "p@1": 0.0,
+          "r@1": 0.0,
+          "p@3": 0.333,
+          "r@3": 0.2,
+          "p@5": 0.2,
+          "r@5": 0.2,
+          "p@10": 0.2,
+          "r@10": 0.4,
+          "first_relevant_rank": 3
+        },
+        {
+          "query": "transport and cargo delivery",
+          "category": "logistics",
+          "top5": [
+            "INV-2026-022",
+            "INV-2026-004",
+            "INV-2026-014",
+            "INV-2026-023",
+            "INV-2026-026"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 0.333,
+          "r@3": 0.2,
+          "p@5": 0.4,
+          "r@5": 0.4,
+          "p@10": 0.4,
+          "r@10": 0.8,
+          "first_relevant_rank": 1
+        },
+        {
+          "query": "healthcare and medical supplies",
+          "category": "medical",
+          "top5": [
+            "INV-2026-014",
+            "INV-2026-011",
+            "INV-2026-004",
+            "INV-2026-003",
+            "INV-2026-017"
+          ],
+          "p@1": 0.0,
+          "r@1": 0.0,
+          "p@3": 0.0,
+          "r@3": 0.0,
+          "p@5": 0.0,
+          "r@5": 0.0,
+          "p@10": 0.1,
+          "r@10": 0.2,
+          "first_relevant_rank": 10
+        },
+        {
+          "query": "protective equipment and medicines",
+          "category": "medical",
+          "top5": [
+            "INV-2026-012",
+            "INV-2026-017",
+            "INV-2026-019",
+            "INV-2026-014",
+            "INV-2026-035"
+          ],
+          "p@1": 0.0,
+          "r@1": 0.0,
+          "p@3": 0.0,
+          "r@3": 0.0,
+          "p@5": 0.0,
+          "r@5": 0.0,
+          "p@10": 0.0,
+          "r@10": 0.0,
+          "first_relevant_rank": null
+        },
+        {
+          "query": "IT services and software subscriptions",
+          "category": "software_services",
+          "top5": [
+            "INV-2026-032",
+            "INV-2026-012",
+            "INV-2026-018",
+            "INV-2026-026",
+            "INV-2026-035"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 0.333,
+          "r@3": 0.2,
+          "p@5": 0.4,
+          "r@5": 0.4,
+          "p@10": 0.2,
+          "r@10": 0.4,
+          "first_relevant_rank": 1
+        },
+        {
+          "query": "cloud and web development work",
+          "category": "software_services",
+          "top5": [
+            "INV-2026-031",
+            "INV-2026-032",
+            "INV-2026-035",
+            "INV-2026-014",
+            "INV-2026-004"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 1.0,
+          "r@3": 0.6,
+          "p@5": 0.6,
+          "r@5": 0.6,
+          "p@10": 0.5,
+          "r@10": 1.0,
+          "first_relevant_rank": 1
+        },
+        {
+          "query": "monthly facility and utility bills",
+          "category": "utilities_rent",
+          "top5": [
+            "INV-2026-036",
+            "INV-2026-039",
+            "INV-2026-012",
+            "INV-2026-040",
+            "INV-2026-034"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 0.667,
+          "r@3": 0.4,
+          "p@5": 0.6,
+          "r@5": 0.6,
+          "p@10": 0.3,
+          "r@10": 0.6,
+          "first_relevant_rank": 1
+        },
+        {
+          "query": "rent and electricity",
+          "category": "utilities_rent",
+          "top5": [
+            "INV-2026-037",
+            "INV-2026-040",
+            "INV-2026-036",
+            "INV-2026-011",
+            "INV-2026-014"
+          ],
+          "p@1": 1.0,
+          "r@1": 0.2,
+          "p@3": 1.0,
+          "r@3": 0.6,
+          "p@5": 0.6,
+          "r@5": 0.6,
+          "p@10": 0.3,
+          "r@10": 0.6,
+          "first_relevant_rank": 1
+        }
+      ],
+      "latency_http_inprocess_incl_query_embedding_cached_after_first": {
+        "n": 112,
+        "median_ms": 7.41,
+        "p95_ms": 9.69,
+        "max_ms": 11.13
+      }
+    }
+  },
+  "scale_keyword": [
+    {
+      "invoices_in_database": 2000,
+      "seconds_to_generate_filler": 5.4,
+      "keyword_latency": {
+        "common_word": {
+          "n": 15,
+          "median_ms": 20.15,
+          "p95_ms": 22.69,
+          "max_ms": 24.87,
+          "matches": 385
+        },
+        "two_words": {
+          "n": 15,
+          "median_ms": 36.03,
+          "p95_ms": 58.43,
+          "max_ms": 112.01,
+          "matches": 72
+        },
+        "invoice_number": {
+          "n": 15,
+          "median_ms": 18.86,
+          "p95_ms": 23.3,
+          "max_ms": 23.41,
+          "matches": 1
+        },
+        "prefix": {
+          "n": 15,
+          "median_ms": 20.01,
+          "p95_ms": 20.89,
+          "max_ms": 21.18,
+          "matches": 376
+        },
+        "with_filters": {
+          "n": 15,
+          "median_ms": 20.05,
+          "p95_ms": 21.96,
+          "max_ms": 24.2,
+          "matches": 347
+        }
+      }
+    },
+    {
+      "invoices_in_database": 10000,
+      "seconds_to_generate_filler": 21.1,
+      "keyword_latency": {
+        "common_word": {
+          "n": 15,
+          "median_ms": 67.21,
+          "p95_ms": 77.93,
+          "max_ms": 94.74,
+          "matches": 1983
+        },
+        "two_words": {
+          "n": 15,
+          "median_ms": 75.15,
+          "p95_ms": 84.83,
+          "max_ms": 135.08,
+          "matches": 363
+        },
+        "invoice_number": {
+          "n": 15,
+          "median_ms": 57.3,
+          "p95_ms": 62.78,
+          "max_ms": 85.66,
+          "matches": 1
+        },
+        "prefix": {
+          "n": 15,
+          "median_ms": 72.05,
+          "p95_ms": 87.59,
+          "max_ms": 94.72,
+          "matches": 1988
+        },
+        "with_filters": {
+          "n": 15,
+          "median_ms": 68.7,
+          "p95_ms": 73.59,
+          "max_ms": 75.88,
+          "matches": 1793
+        }
+      }
+    }
+  ]
+}

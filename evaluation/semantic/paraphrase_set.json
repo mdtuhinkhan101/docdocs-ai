@@ -1,0 +1,898 @@
+{
+ "docs": [
+  {
+   "id": "d01",
+   "category": "fasteners",
+   "number": "INV-2026-1001",
+   "supplier": "Hartley Hardware Ltd",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-02",
+   "currency": "USD",
+   "total": "137",
+   "items": [
+    "Galvanised roofing nails 75mm",
+    "Hex bolts M10 box of 100"
+   ]
+  },
+  {
+   "id": "d02",
+   "category": "fasteners",
+   "number": "INV-2026-1002",
+   "supplier": "Coastal Builders Supply",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-03",
+   "currency": "USD",
+   "total": "174",
+   "items": [
+    "Countersunk wood screws 50mm",
+    "Wall plugs assorted pack"
+   ]
+  },
+  {
+   "id": "d03",
+   "category": "fasteners",
+   "number": "INV-2026-1003",
+   "supplier": "Ironmonger & Sons",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-04",
+   "currency": "USD",
+   "total": "211",
+   "items": [
+    "Steel rivets 4mm",
+    "Threaded rod 1m zinc plated",
+    "Washers and nuts mixed bag"
+   ]
+  },
+  {
+   "id": "d04",
+   "category": "stationery",
+   "number": "INV-2026-1004",
+   "supplier": "Paperline Office Products",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-05",
+   "currency": "USD",
+   "total": "248",
+   "items": [
+    "A4 copier paper 80gsm 5 reams",
+    "Ballpoint pens blue box of 50"
+   ]
+  },
+  {
+   "id": "d05",
+   "category": "stationery",
+   "number": "INV-2026-1005",
+   "supplier": "Quill & Co Stationers",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-06",
+   "currency": "USD",
+   "total": "285",
+   "items": [
+    "Ring binders A4",
+    "Sticky notes yellow",
+    "Heavy duty stapler"
+   ]
+  },
+  {
+   "id": "d06",
+   "category": "stationery",
+   "number": "INV-2026-1006",
+   "supplier": "Desk Essentials Ltd",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-07",
+   "currency": "USD",
+   "total": "322",
+   "items": [
+    "Highlighter pens set",
+    "Manila folders 100 pack",
+    "Whiteboard markers assorted"
+   ]
+  },
+  {
+   "id": "d07",
+   "category": "computers",
+   "number": "INV-2026-1007",
+   "supplier": "Bytewise Systems",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-08",
+   "currency": "USD",
+   "total": "359",
+   "items": [
+    "Laptop 14 inch Core i5 16GB",
+    "Wireless optical mouse"
+   ]
+  },
+  {
+   "id": "d08",
+   "category": "computers",
+   "number": "INV-2026-1008",
+   "supplier": "Northgate IT Supplies",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-09",
+   "currency": "USD",
+   "total": "396",
+   "items": [
+    "USB-C docking station",
+    "External SSD 1TB",
+    "HDMI cable 2m"
+   ]
+  },
+  {
+   "id": "d09",
+   "category": "computers",
+   "number": "INV-2026-1009",
+   "supplier": "Pixel Point Technologies",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-10",
+   "currency": "USD",
+   "total": "433",
+   "items": [
+    "Notebook computer 15 inch",
+    "Laptop carry sleeve",
+    "Webcam full HD"
+   ]
+  },
+  {
+   "id": "d10",
+   "category": "cleaning",
+   "number": "INV-2026-1010",
+   "supplier": "BrightSpark Cleaning Supplies",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-11",
+   "currency": "USD",
+   "total": "470",
+   "items": [
+    "Floor disinfectant concentrate 5L",
+    "Microfibre mop heads pack of 10"
+   ]
+  },
+  {
+   "id": "d11",
+   "category": "cleaning",
+   "number": "INV-2026-1011",
+   "supplier": "CleanWave Traders",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-12",
+   "currency": "USD",
+   "total": "507",
+   "items": [
+    "Heavy duty rubbish bags 90L roll",
+    "Toilet bleach gel 750ml"
+   ]
+  },
+  {
+   "id": "d12",
+   "category": "cleaning",
+   "number": "INV-2026-1012",
+   "supplier": "Hygiene First Ltd",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-13",
+   "currency": "USD",
+   "total": "544",
+   "items": [
+    "Antibacterial hand soap refill 5L",
+    "Glass cleaner spray",
+    "Scouring pads bulk"
+   ]
+  },
+  {
+   "id": "d13",
+   "category": "food",
+   "number": "INV-2026-1013",
+   "supplier": "Golden Harvest Foods",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-14",
+   "currency": "USD",
+   "total": "581",
+   "items": [
+    "Basmati rice 25kg sack",
+    "Sunflower cooking oil 20L"
+   ]
+  },
+  {
+   "id": "d14",
+   "category": "food",
+   "number": "INV-2026-1014",
+   "supplier": "Riverside Wholesale Grocers",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-15",
+   "currency": "USD",
+   "total": "618",
+   "items": [
+    "Fresh chicken breast fillets 10kg",
+    "Red lentils 10kg",
+    "Iodised salt 50kg"
+   ]
+  },
+  {
+   "id": "d15",
+   "category": "food",
+   "number": "INV-2026-1015",
+   "supplier": "Spice Route Trading",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-16",
+   "currency": "USD",
+   "total": "655",
+   "items": [
+    "Wheat flour 50kg bag",
+    "Granulated sugar 25kg",
+    "Frozen mixed vegetables 5kg"
+   ]
+  },
+  {
+   "id": "d16",
+   "category": "medical",
+   "number": "INV-2026-1016",
+   "supplier": "MediCare Distributors",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-17",
+   "currency": "USD",
+   "total": "692",
+   "items": [
+    "Disposable nitrile gloves medium box of 100",
+    "Surgical face masks 3-ply box"
+   ]
+  },
+  {
+   "id": "d17",
+   "category": "medical",
+   "number": "INV-2026-1017",
+   "supplier": "HealthLine Pharma",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-18",
+   "currency": "USD",
+   "total": "729",
+   "items": [
+    "Paracetamol 500mg tablets 1000",
+    "Adhesive bandages assorted",
+    "Digital thermometer"
+   ]
+  },
+  {
+   "id": "d18",
+   "category": "medical",
+   "number": "INV-2026-1018",
+   "supplier": "ClinicPro Supplies",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-19",
+   "currency": "USD",
+   "total": "766",
+   "items": [
+    "Sterile syringes 5ml",
+    "Antiseptic solution 500ml",
+    "Examination couch paper roll"
+   ]
+  },
+  {
+   "id": "d19",
+   "category": "freight",
+   "number": "INV-2026-1019",
+   "supplier": "SwiftHaul Logistics",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-20",
+   "currency": "USD",
+   "total": "803",
+   "items": [
+    "Pallet freight Dhaka to Chattogram",
+    "Fuel surcharge"
+   ]
+  },
+  {
+   "id": "d20",
+   "category": "freight",
+   "number": "INV-2026-1020",
+   "supplier": "Delta Cargo Movers",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-21",
+   "currency": "USD",
+   "total": "840",
+   "items": [
+    "Container demurrage 3 days",
+    "Loading and unloading labour"
+   ]
+  },
+  {
+   "id": "d21",
+   "category": "freight",
+   "number": "INV-2026-1021",
+   "supplier": "RoadRunner Transport",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-22",
+   "currency": "USD",
+   "total": "877",
+   "items": [
+    "Truck hire full day with driver",
+    "Highway toll charges",
+    "Warehouse handling fee"
+   ]
+  },
+  {
+   "id": "d22",
+   "category": "electrical",
+   "number": "INV-2026-1022",
+   "supplier": "BrightWire Electricals",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-23",
+   "currency": "USD",
+   "total": "914",
+   "items": [
+    "LED tube light 18W pack of 10",
+    "Copper cable 2.5mm 100m"
+   ]
+  },
+  {
+   "id": "d23",
+   "category": "electrical",
+   "number": "INV-2026-1023",
+   "supplier": "Voltage Masters",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-24",
+   "currency": "USD",
+   "total": "951",
+   "items": [
+    "Circuit breaker 32A",
+    "Distribution board 12 way",
+    "Extension socket strip"
+   ]
+  },
+  {
+   "id": "d24",
+   "category": "electrical",
+   "number": "INV-2026-1024",
+   "supplier": "Lumen & Power Co",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-25",
+   "currency": "USD",
+   "total": "988",
+   "items": [
+    "Floodlight 100W outdoor",
+    "Conduit pipe 20mm",
+    "Light switch plate white"
+   ]
+  },
+  {
+   "id": "d25",
+   "category": "furniture",
+   "number": "INV-2026-1025",
+   "supplier": "Comfort Office Interiors",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-26",
+   "currency": "USD",
+   "total": "1025",
+   "items": [
+    "Ergonomic office chair mesh back",
+    "Adjustable standing desk"
+   ]
+  },
+  {
+   "id": "d26",
+   "category": "furniture",
+   "number": "INV-2026-1026",
+   "supplier": "WoodCraft Furniture",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-27",
+   "currency": "USD",
+   "total": "1062",
+   "items": [
+    "Four drawer filing cabinet steel",
+    "Bookshelf five tier oak"
+   ]
+  },
+  {
+   "id": "d27",
+   "category": "furniture",
+   "number": "INV-2026-1027",
+   "supplier": "Workspace Outfitters",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-01",
+   "currency": "USD",
+   "total": "1099",
+   "items": [
+    "Conference table eight seater",
+    "Visitor armchair fabric",
+    "Reception sofa two seater"
+   ]
+  },
+  {
+   "id": "d28",
+   "category": "software",
+   "number": "INV-2026-1028",
+   "supplier": "CloudNine Solutions",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-02",
+   "currency": "USD",
+   "total": "1136",
+   "items": [
+    "Annual software licence renewal 25 users",
+    "Cloud hosting monthly plan"
+   ]
+  },
+  {
+   "id": "d29",
+   "category": "software",
+   "number": "INV-2026-1029",
+   "supplier": "CodeBridge Services",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-03",
+   "currency": "USD",
+   "total": "1173",
+   "items": [
+    "Technical support retainer 20 hours",
+    "Domain name registration two years"
+   ]
+  },
+  {
+   "id": "d30",
+   "category": "software",
+   "number": "INV-2026-1030",
+   "supplier": "DataVault Systems",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-04",
+   "currency": "USD",
+   "total": "1210",
+   "items": [
+    "Backup subscription 5TB per year",
+    "Security audit and penetration test"
+   ]
+  },
+  {
+   "id": "d31",
+   "category": "printing",
+   "number": "INV-2026-1031",
+   "supplier": "Inkwell Print House",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-05",
+   "currency": "USD",
+   "total": "1247",
+   "items": [
+    "Brochure design and printing 1000 copies",
+    "Roll-up banner 85x200cm"
+   ]
+  },
+  {
+   "id": "d32",
+   "category": "printing",
+   "number": "INV-2026-1032",
+   "supplier": "Pressline Graphics",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-06",
+   "currency": "USD",
+   "total": "1284",
+   "items": [
+    "Business cards 500 matt laminated",
+    "A5 flyers double sided 2000"
+   ]
+  },
+  {
+   "id": "d33",
+   "category": "printing",
+   "number": "INV-2026-1033",
+   "supplier": "SignWorks Studio",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-07",
+   "currency": "USD",
+   "total": "1321",
+   "items": [
+    "Shopfront signboard illuminated",
+    "Vinyl stickers custom die cut"
+   ]
+  },
+  {
+   "id": "d34",
+   "category": "vehicle",
+   "number": "INV-2026-1034",
+   "supplier": "AutoCare Garage",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-08",
+   "currency": "USD",
+   "total": "1358",
+   "items": [
+    "Engine oil and filter change",
+    "Brake pad replacement front axle"
+   ]
+  },
+  {
+   "id": "d35",
+   "category": "vehicle",
+   "number": "INV-2026-1035",
+   "supplier": "Mechanix Workshop",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-09",
+   "currency": "USD",
+   "total": "1395",
+   "items": [
+    "Tyre rotation and wheel balancing",
+    "Air conditioning gas refill"
+   ]
+  },
+  {
+   "id": "d36",
+   "category": "vehicle",
+   "number": "INV-2026-1036",
+   "supplier": "FleetFix Services",
+   "customer": "Meridian Trading Company",
+   "date": "2026-03-10",
+   "currency": "USD",
+   "total": "1432",
+   "items": [
+    "Battery replacement 12V",
+    "Wheel alignment",
+    "Windscreen wiper blades"
+   ]
+  }
+ ],
+ "queries": [
+  {
+   "id": "q01",
+   "type": "paraphrase",
+   "text": "things used to join pieces of timber together",
+   "relevant": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "category": "fasteners"
+  },
+  {
+   "id": "q02",
+   "type": "paraphrase",
+   "text": "metal pins and small fixings used by carpenters",
+   "relevant": [
+    "d01",
+    "d02",
+    "d03"
+   ],
+   "category": "fasteners"
+  },
+  {
+   "id": "q03",
+   "type": "paraphrase",
+   "text": "supplies for writing and organising paperwork",
+   "relevant": [
+    "d04",
+    "d05",
+    "d06"
+   ],
+   "category": "stationery"
+  },
+  {
+   "id": "q04",
+   "type": "paraphrase",
+   "text": "everyday items for jotting memos and tidying documents",
+   "relevant": [
+    "d04",
+    "d05",
+    "d06"
+   ],
+   "category": "stationery"
+  },
+  {
+   "id": "q05",
+   "type": "paraphrase",
+   "text": "portable machines for staff to work on",
+   "relevant": [
+    "d07",
+    "d08",
+    "d09"
+   ],
+   "category": "computers"
+  },
+  {
+   "id": "q06",
+   "type": "paraphrase",
+   "text": "peripherals and accessories for a workstation",
+   "relevant": [
+    "d07",
+    "d08",
+    "d09"
+   ],
+   "category": "computers"
+  },
+  {
+   "id": "q07",
+   "type": "paraphrase",
+   "text": "sanitising products and refuse sacks for the premises",
+   "relevant": [
+    "d10",
+    "d11",
+    "d12"
+   ],
+   "category": "cleaning"
+  },
+  {
+   "id": "q08",
+   "type": "paraphrase",
+   "text": "detergents for keeping rooms hygienic",
+   "relevant": [
+    "d10",
+    "d11",
+    "d12"
+   ],
+   "category": "cleaning"
+  },
+  {
+   "id": "q09",
+   "type": "paraphrase",
+   "text": "staple grains and ingredients for preparing meals in a canteen",
+   "relevant": [
+    "d13",
+    "d14",
+    "d15"
+   ],
+   "category": "food"
+  },
+  {
+   "id": "q10",
+   "type": "paraphrase",
+   "text": "bulk kitchen provisions",
+   "relevant": [
+    "d13",
+    "d14",
+    "d15"
+   ],
+   "category": "food"
+  },
+  {
+   "id": "q11",
+   "type": "paraphrase",
+   "text": "protective coverings for hands and mouths in a clinic",
+   "relevant": [
+    "d16",
+    "d17",
+    "d18"
+   ],
+   "category": "medical"
+  },
+  {
+   "id": "q12",
+   "type": "paraphrase",
+   "text": "healthcare consumables and remedies",
+   "relevant": [
+    "d16",
+    "d17",
+    "d18"
+   ],
+   "category": "medical"
+  },
+  {
+   "id": "q13",
+   "type": "paraphrase",
+   "text": "moving goods between cities by road",
+   "relevant": [
+    "d19",
+    "d20",
+    "d21"
+   ],
+   "category": "freight"
+  },
+  {
+   "id": "q14",
+   "type": "paraphrase",
+   "text": "costs of carrying merchandise between depots by lorry",
+   "relevant": [
+    "d19",
+    "d20",
+    "d21"
+   ],
+   "category": "freight"
+  },
+  {
+   "id": "q15",
+   "type": "paraphrase",
+   "text": "wiring and illumination equipment",
+   "relevant": [
+    "d22",
+    "d23",
+    "d24"
+   ],
+   "category": "electrical"
+  },
+  {
+   "id": "q16",
+   "type": "paraphrase",
+   "text": "equipment that supplies current and illuminates a building",
+   "relevant": [
+    "d22",
+    "d23",
+    "d24"
+   ],
+   "category": "electrical"
+  },
+  {
+   "id": "q17",
+   "type": "paraphrase",
+   "text": "places to sit and keep records in a workplace",
+   "relevant": [
+    "d25",
+    "d26",
+    "d27"
+   ],
+   "category": "furniture"
+  },
+  {
+   "id": "q18",
+   "type": "paraphrase",
+   "text": "furnishing a boardroom for meetings",
+   "relevant": [
+    "d25",
+    "d26",
+    "d27"
+   ],
+   "category": "furniture"
+  },
+  {
+   "id": "q19",
+   "type": "paraphrase",
+   "text": "recurring payments for applications and online data storage",
+   "relevant": [
+    "d28",
+    "d29",
+    "d30"
+   ],
+   "category": "software"
+  },
+  {
+   "id": "q20",
+   "type": "paraphrase",
+   "text": "specialists helping staff fix computer problems",
+   "relevant": [
+    "d28",
+    "d29",
+    "d30"
+   ],
+   "category": "software"
+  },
+  {
+   "id": "q21",
+   "type": "paraphrase",
+   "text": "promotional leaflets and signage",
+   "relevant": [
+    "d31",
+    "d32",
+    "d33"
+   ],
+   "category": "printing"
+  },
+  {
+   "id": "q22",
+   "type": "paraphrase",
+   "text": "marketing materials made on paper",
+   "relevant": [
+    "d31",
+    "d32",
+    "d33"
+   ],
+   "category": "printing"
+  },
+  {
+   "id": "q23",
+   "type": "paraphrase",
+   "text": "keeping a delivery van roadworthy",
+   "relevant": [
+    "d34",
+    "d35",
+    "d36"
+   ],
+   "category": "vehicle"
+  },
+  {
+   "id": "q24",
+   "type": "paraphrase",
+   "text": "repairs and upkeep for a car",
+   "relevant": [
+    "d34",
+    "d35",
+    "d36"
+   ],
+   "category": "vehicle"
+  },
+  {
+   "id": "q25",
+   "type": "exact",
+   "text": "hex bolts",
+   "relevant": [
+    "d01"
+   ],
+   "category": "fasteners"
+  },
+  {
+   "id": "q26",
+   "type": "exact",
+   "text": "ring binders",
+   "relevant": [
+    "d05"
+   ],
+   "category": "stationery"
+  },
+  {
+   "id": "q27",
+   "type": "exact",
+   "text": "docking station",
+   "relevant": [
+    "d08"
+   ],
+   "category": "computers"
+  },
+  {
+   "id": "q28",
+   "type": "exact",
+   "text": "microfibre mop",
+   "relevant": [
+    "d10"
+   ],
+   "category": "cleaning"
+  },
+  {
+   "id": "q29",
+   "type": "exact",
+   "text": "basmati rice",
+   "relevant": [
+    "d13"
+   ],
+   "category": "food"
+  },
+  {
+   "id": "q30",
+   "type": "exact",
+   "text": "nitrile gloves",
+   "relevant": [
+    "d16"
+   ],
+   "category": "medical"
+  },
+  {
+   "id": "q31",
+   "type": "exact",
+   "text": "demurrage",
+   "relevant": [
+    "d20"
+   ],
+   "category": "freight"
+  },
+  {
+   "id": "q32",
+   "type": "exact",
+   "text": "circuit breaker",
+   "relevant": [
+    "d23"
+   ],
+   "category": "electrical"
+  },
+  {
+   "id": "q33",
+   "type": "exact",
+   "text": "filing cabinet",
+   "relevant": [
+    "d26"
+   ],
+   "category": "furniture"
+  },
+  {
+   "id": "q34",
+   "type": "exact",
+   "text": "penetration test",
+   "relevant": [
+    "d30"
+   ],
+   "category": "software"
+  },
+  {
+   "id": "q35",
+   "type": "exact",
+   "text": "roll-up banner",
+   "relevant": [
+    "d31"
+   ],
+   "category": "printing"
+  },
+  {
+   "id": "q36",
+   "type": "exact",
+   "text": "wheel alignment",
+   "relevant": [
+    "d35",
+    "d36"
+   ],
+   "category": "vehicle"
+  }
+ ]
+}

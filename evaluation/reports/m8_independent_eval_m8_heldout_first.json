@@ -1,0 +1,1128 @@
+{
+ "tag": "m8_heldout_first",
+ "provider": "rule_based",
+ "backend": "/home/claude/docdocs-ai/backend",
+ "python": "3.13.18",
+ "documents": 65,
+ "total_seconds": 25.8,
+ "peak_rss_mb": 396.2,
+ "summary": {
+  "ALL": {
+   "documents": 65,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 75,
+   "invoices_predicted": 75,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 77.0,
+   "fields_scored": 600,
+   "per_field_pct": {
+    "invoice_number": 36.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 81.3,
+    "subtotal": 81.3,
+    "tax": 78.7,
+    "total": 40.0,
+    "currency": 98.7
+   },
+   "null_fields_kept_null_pct": 96.0,
+   "invented_values": 1,
+   "line_item_precision_pct": 53.7,
+   "line_item_recall_pct": 37.2,
+   "line_item_numeric_recall_pct": 58.6,
+   "line_items_true": 471,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 63,
+   "invoices_with_error": 75,
+   "erroneous_but_unflagged": 12,
+   "seconds_per_document_mean": 0.4,
+   "pages": 81,
+   "seconds_per_page": 0.318,
+   "mean_ocr_confidence": 0.93
+  },
+  "style:h_trade": {
+   "documents": 13,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 15,
+   "invoices_predicted": 15,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 74.2,
+   "fields_scored": 120,
+   "per_field_pct": {
+    "invoice_number": 0.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 93.3,
+    "total": 0.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": 100.0,
+   "invented_values": 0,
+   "line_item_precision_pct": 0.0,
+   "line_item_recall_pct": 0.0,
+   "line_item_numeric_recall_pct": 100.0,
+   "line_items_true": 98,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 15,
+   "invoices_with_error": 15,
+   "erroneous_but_unflagged": 0,
+   "seconds_per_document_mean": 0.37,
+   "pages": 16,
+   "seconds_per_page": 0.298,
+   "mean_ocr_confidence": null
+  },
+  "cond:digital": {
+   "documents": 45,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 55,
+   "invoices_predicted": 55,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 78.2,
+   "fields_scored": 440,
+   "per_field_pct": {
+    "invoice_number": 40.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 81.8,
+    "subtotal": 81.8,
+    "tax": 81.8,
+    "total": 40.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": 96.0,
+   "invented_values": 1,
+   "line_item_precision_pct": 57.6,
+   "line_item_recall_pct": 39.2,
+   "line_item_numeric_recall_pct": 59.8,
+   "line_items_true": 378,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 45,
+   "invoices_with_error": 55,
+   "erroneous_but_unflagged": 10,
+   "seconds_per_document_mean": 0.03,
+   "pages": 61,
+   "seconds_per_page": 0.02,
+   "mean_ocr_confidence": null
+  },
+  "kind:single invoice": {
+   "documents": 35,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 35,
+   "invoices_predicted": 35,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 75.4,
+   "fields_scored": 280,
+   "per_field_pct": {
+    "invoice_number": 31.4,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 74.3,
+    "total": 40.0,
+    "currency": 97.1
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 46.9,
+   "line_item_recall_pct": 34.9,
+   "line_item_numeric_recall_pct": 58.1,
+   "line_items_true": 172,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 30,
+   "invoices_with_error": 35,
+   "erroneous_but_unflagged": 5,
+   "seconds_per_document_mean": 0.71,
+   "pages": 35,
+   "seconds_per_page": 0.71,
+   "mean_ocr_confidence": null
+  },
+  "HELDOUT": {
+   "documents": 65,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 75,
+   "invoices_predicted": 75,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 77.0,
+   "fields_scored": 600,
+   "per_field_pct": {
+    "invoice_number": 36.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 81.3,
+    "subtotal": 81.3,
+    "tax": 78.7,
+    "total": 40.0,
+    "currency": 98.7
+   },
+   "null_fields_kept_null_pct": 96.0,
+   "invented_values": 1,
+   "line_item_precision_pct": 53.7,
+   "line_item_recall_pct": 37.2,
+   "line_item_numeric_recall_pct": 58.6,
+   "line_items_true": 471,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 63,
+   "invoices_with_error": 75,
+   "erroneous_but_unflagged": 12,
+   "seconds_per_document_mean": 0.4,
+   "pages": 81,
+   "seconds_per_page": 0.318,
+   "mean_ocr_confidence": null
+  },
+  "kind:credit": {
+   "documents": 5,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 5,
+   "invoices_predicted": 5,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 77.5,
+   "fields_scored": 40,
+   "per_field_pct": {
+    "invoice_number": 40.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 80.0,
+    "total": 40.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 50.0,
+   "line_item_recall_pct": 40.0,
+   "line_item_numeric_recall_pct": 60.0,
+   "line_items_true": 15,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 4,
+   "invoices_with_error": 5,
+   "erroneous_but_unflagged": 1,
+   "seconds_per_document_mean": 0.02,
+   "pages": 5,
+   "seconds_per_page": 0.022,
+   "mean_ocr_confidence": null
+  },
+  "kind:missing": {
+   "documents": 15,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 15,
+   "invoices_predicted": 15,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 80.0,
+   "fields_scored": 120,
+   "per_field_pct": {
+    "invoice_number": 40.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 86.7,
+    "subtotal": 86.7,
+    "tax": 86.7,
+    "total": 40.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": 96.0,
+   "invented_values": 1,
+   "line_item_precision_pct": 55.8,
+   "line_item_recall_pct": 40.0,
+   "line_item_numeric_recall_pct": 60.0,
+   "line_items_true": 60,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 13,
+   "invoices_with_error": 15,
+   "erroneous_but_unflagged": 2,
+   "seconds_per_document_mean": 0.02,
+   "pages": 15,
+   "seconds_per_page": 0.023,
+   "mean_ocr_confidence": null
+  },
+  "kind:three invoices": {
+   "documents": 5,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 15,
+   "invoices_predicted": 15,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 77.5,
+   "fields_scored": 120,
+   "per_field_pct": {
+    "invoice_number": 40.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 80.0,
+    "total": 40.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 44.7,
+   "line_item_recall_pct": 31.5,
+   "line_item_numeric_recall_pct": 53.7,
+   "line_items_true": 54,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 12,
+   "invoices_with_error": 15,
+   "erroneous_but_unflagged": 3,
+   "seconds_per_document_mean": 0.03,
+   "pages": 15,
+   "seconds_per_page": 0.011,
+   "mean_ocr_confidence": null
+  },
+  "kind:34 line items": {
+   "documents": 5,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 5,
+   "invoices_predicted": 5,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 77.5,
+   "fields_scored": 40,
+   "per_field_pct": {
+    "invoice_number": 40.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 80.0,
+    "total": 40.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 64.8,
+   "line_item_recall_pct": 40.0,
+   "line_item_numeric_recall_pct": 60.0,
+   "line_items_true": 170,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 4,
+   "invoices_with_error": 5,
+   "erroneous_but_unflagged": 1,
+   "seconds_per_document_mean": 0.06,
+   "pages": 11,
+   "seconds_per_page": 0.027,
+   "mean_ocr_confidence": null
+  },
+  "cond:scan_clean": {
+   "documents": 5,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 5,
+   "invoices_predicted": 5,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 77.5,
+   "fields_scored": 40,
+   "per_field_pct": {
+    "invoice_number": 40.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 80.0,
+    "total": 40.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 53.3,
+   "line_item_recall_pct": 34.8,
+   "line_item_numeric_recall_pct": 52.2,
+   "line_items_true": 23,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 4,
+   "invoices_with_error": 5,
+   "erroneous_but_unflagged": 1,
+   "seconds_per_document_mean": 0.51,
+   "pages": 5,
+   "seconds_per_page": 0.506,
+   "mean_ocr_confidence": null
+  },
+  "cond:scan": {
+   "documents": 20,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 20,
+   "invoices_predicted": 20,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 73.8,
+   "fields_scored": 160,
+   "per_field_pct": {
+    "invoice_number": 25.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 70.0,
+    "total": 40.0,
+    "currency": 95.0
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 39.1,
+   "line_item_recall_pct": 29.0,
+   "line_item_numeric_recall_pct": 53.8,
+   "line_items_true": 93,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 18,
+   "invoices_with_error": 20,
+   "erroneous_but_unflagged": 2,
+   "seconds_per_document_mean": 1.23,
+   "pages": 20,
+   "seconds_per_page": 1.226,
+   "mean_ocr_confidence": null
+  },
+  "cond:scan_noise": {
+   "documents": 5,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 5,
+   "invoices_predicted": 5,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 67.5,
+   "fields_scored": 40,
+   "per_field_pct": {
+    "invoice_number": 0.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 40.0,
+    "total": 40.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 33.3,
+   "line_item_recall_pct": 26.1,
+   "line_item_numeric_recall_pct": 52.2,
+   "line_items_true": 23,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 5,
+   "invoices_with_error": 5,
+   "erroneous_but_unflagged": 0,
+   "seconds_per_document_mean": 1.69,
+   "pages": 5,
+   "seconds_per_page": 1.691,
+   "mean_ocr_confidence": null
+  },
+  "cond:scan_rotate": {
+   "documents": 5,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 5,
+   "invoices_predicted": 5,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 77.5,
+   "fields_scored": 40,
+   "per_field_pct": {
+    "invoice_number": 40.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 80.0,
+    "total": 40.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 31.2,
+   "line_item_recall_pct": 23.8,
+   "line_item_numeric_recall_pct": 61.9,
+   "line_items_true": 21,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 4,
+   "invoices_with_error": 5,
+   "erroneous_but_unflagged": 1,
+   "seconds_per_document_mean": 0.53,
+   "pages": 5,
+   "seconds_per_page": 0.527,
+   "mean_ocr_confidence": null
+  },
+  "cond:scan_combined": {
+   "documents": 5,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 5,
+   "invoices_predicted": 5,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 72.5,
+   "fields_scored": 40,
+   "per_field_pct": {
+    "invoice_number": 20.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 80.0,
+    "subtotal": 80.0,
+    "tax": 80.0,
+    "total": 40.0,
+    "currency": 80.0
+   },
+   "null_fields_kept_null_pct": null,
+   "invented_values": 0,
+   "line_item_precision_pct": 40.0,
+   "line_item_recall_pct": 30.8,
+   "line_item_numeric_recall_pct": 50.0,
+   "line_items_true": 26,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 5,
+   "invoices_with_error": 5,
+   "erroneous_but_unflagged": 0,
+   "seconds_per_document_mean": 2.18,
+   "pages": 5,
+   "seconds_per_page": 2.182,
+   "mean_ocr_confidence": null
+  },
+  "style:h_service": {
+   "documents": 13,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 15,
+   "invoices_predicted": 15,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 87.5,
+   "fields_scored": 120,
+   "per_field_pct": {
+    "invoice_number": 0.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": 100.0,
+   "invented_values": 0,
+   "line_item_precision_pct": 0.0,
+   "line_item_recall_pct": 0.0,
+   "line_item_numeric_recall_pct": 0.0,
+   "line_items_true": 89,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 15,
+   "invoices_with_error": 15,
+   "erroneous_but_unflagged": 0,
+   "seconds_per_document_mean": 0.38,
+   "pages": 16,
+   "seconds_per_page": 0.305,
+   "mean_ocr_confidence": null
+  },
+  "style:h_bd_bill": {
+   "documents": 13,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 15,
+   "invoices_predicted": 15,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 85.8,
+   "fields_scored": 120,
+   "per_field_pct": {
+    "invoice_number": 93.3,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 0.0,
+    "currency": 93.3
+   },
+   "null_fields_kept_null_pct": 100.0,
+   "invented_values": 0,
+   "line_item_precision_pct": 91.9,
+   "line_item_recall_pct": 92.9,
+   "line_item_numeric_recall_pct": 94.9,
+   "line_items_true": 98,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 15,
+   "invoices_with_error": 15,
+   "erroneous_but_unflagged": 0,
+   "seconds_per_document_mean": 0.36,
+   "pages": 16,
+   "seconds_per_page": 0.295,
+   "mean_ocr_confidence": null
+  },
+  "style:h_eu_discount": {
+   "documents": 13,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 15,
+   "invoices_predicted": 15,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 85.8,
+   "fields_scored": 120,
+   "per_field_pct": {
+    "invoice_number": 86.7,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 6.7,
+    "subtotal": 100.0,
+    "tax": 93.3,
+    "total": 100.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": 100.0,
+   "invented_values": 0,
+   "line_item_precision_pct": null,
+   "line_item_recall_pct": 0.0,
+   "line_item_numeric_recall_pct": 0.0,
+   "line_items_true": 99,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 3,
+   "invoices_with_error": 15,
+   "erroneous_but_unflagged": 12,
+   "seconds_per_document_mean": 0.39,
+   "pages": 17,
+   "seconds_per_page": 0.301,
+   "mean_ocr_confidence": null
+  },
+  "style:h_compact": {
+   "documents": 13,
+   "success_rate_pct": 100.0,
+   "failed_documents": 0,
+   "invoices_true": 15,
+   "invoices_predicted": 15,
+   "segmentation_invoice_recall_pct": 100.0,
+   "segmentation_doc_exact_pct": 100.0,
+   "field_accuracy_pct": 51.7,
+   "fields_scored": 120,
+   "per_field_pct": {
+    "invoice_number": 0.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 6.7,
+    "tax": 6.7,
+    "total": 0.0,
+    "currency": 100.0
+   },
+   "null_fields_kept_null_pct": 80.0,
+   "invented_values": 1,
+   "line_item_precision_pct": 73.0,
+   "line_item_recall_pct": 96.6,
+   "line_item_numeric_recall_pct": 97.7,
+   "line_items_true": 87,
+   "invoices_exact_pct": 0.0,
+   "invoices_flagged_for_review": 15,
+   "invoices_with_error": 15,
+   "erroneous_but_unflagged": 0,
+   "seconds_per_document_mean": 0.48,
+   "pages": 16,
+   "seconds_per_page": 0.393,
+   "mean_ocr_confidence": null
+  }
+ },
+ "failures": [],
+ "error_examples": [
+  {
+   "file": "h_trade_single_0.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "INV-2026-98625"
+  },
+  {
+   "file": "h_trade_single_0.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "142623.51"
+  },
+  {
+   "file": "h_trade_single_0.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('steel shelving unit model 562', Decimal('25'), Decimal('401.86'), Decimal('10046.50'))",
+    "('led panel light 40w', Decimal('10'), Decimal('638.95'), Decimal('6389.50'))"
+   ],
+   "predicted_not_in_truth": [
+    "('shelving unit model 562', Decimal('25'), Decimal('401.86'), Decimal('10046.50'))",
+    "('panel light 40w', Decimal('10'), Decimal('638.95'), Decimal('6389.50'))"
+   ]
+  },
+  {
+   "file": "h_trade_single_1.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "BN-2025-21593"
+  },
+  {
+   "file": "h_trade_single_1.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "196660.50"
+  },
+  {
+   "file": "h_trade_single_1.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('usb-c charging cable', Decimal('12'), Decimal('3999.16'), Decimal('47989.92'))",
+    "('ceramic floor tiles model 721', Decimal('25'), Decimal('3313.46'), Decimal('82836.50'))"
+   ],
+   "predicted_not_in_truth": [
+    "('charging cable', Decimal('12'), Decimal('3999.16'), Decimal('47989.92'))",
+    "('floor tiles model 721', Decimal('25'), Decimal('3313.46'), Decimal('82836.50'))"
+   ]
+  },
+  {
+   "file": "h_trade_single_2.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "SI-2024-31979"
+  },
+  {
+   "file": "h_trade_single_2.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "247238.68"
+  },
+  {
+   "file": "h_trade_single_2.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('usb-c charging cable model 348', Decimal('40'), Decimal('3980.54'), Decimal('159221.60'))",
+    "('safety gloves (pair)', Decimal('2'), Decimal('4404.85'), Decimal('8809.70'))"
+   ],
+   "predicted_not_in_truth": [
+    "('charging cable model 348', Decimal('40'), Decimal('3980.54'), Decimal('159221.60'))",
+    "('gloves (pair)', Decimal('2'), Decimal('4404.85'), Decimal('8809.70'))"
+   ]
+  },
+  {
+   "file": "h_trade_credit.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "CN-2024-9300"
+  },
+  {
+   "file": "h_trade_credit.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "-163352.86"
+  },
+  {
+   "file": "h_trade_credit.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('ceramic floor tiles', Decimal('25'), Decimal('-2557.92'), Decimal('-63948.00'))",
+    "('ceramic floor tiles model 223', Decimal('10'), Decimal('-2309.22'), Decimal('-23092.20'))"
+   ],
+   "predicted_not_in_truth": [
+    "('floor tiles', Decimal('25'), Decimal('-2557.92'), Decimal('-63948.00'))",
+    "('floor tiles model 223', Decimal('10'), Decimal('-2309.22'), Decimal('-23092.20'))"
+   ]
+  },
+  {
+   "file": "h_trade_missing_tax.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "A-2024-55247"
+  },
+  {
+   "file": "h_trade_missing_tax.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "31679.33"
+  },
+  {
+   "file": "h_trade_missing_tax.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('led panel light 40w model 458', Decimal('2'), Decimal('2554.3'), Decimal('5108.60'))",
+    "('copper wire 2.5mm model 378', Decimal('2.5'), Decimal('2396.53'), Decimal('5991.33'))"
+   ],
+   "predicted_not_in_truth": [
+    "('panel light 40w model 458', Decimal('2'), Decimal('2554.30'), Decimal('5108.60'))",
+    "('wire 2.5mm model 378', Decimal('2.5'), Decimal('2396.53'), Decimal('5991.33'))"
+   ]
+  },
+  {
+   "file": "h_trade_missing_customer_date.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "INV-2026-29526"
+  },
+  {
+   "file": "h_trade_missing_customer_date.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "132131.15"
+  },
+  {
+   "file": "h_trade_missing_customer_date.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('toner cartridge black model 295', Decimal('5'), Decimal('3806.11'), Decimal('19030.55'))",
+    "('safety gloves (pair) model 425', Decimal('2'), Decimal('3000.88'), Decimal('6001.76'))"
+   ],
+   "predicted_not_in_truth": [
+    "('cartridge black model 295', Decimal('5'), Decimal('3806.11'), Decimal('19030.55'))",
+    "('gloves (pair) model 425', Decimal('2'), Decimal('3000.88'), Decimal('6001.76'))"
+   ]
+  },
+  {
+   "file": "h_trade_missing_currency_subtotal.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "A-2024-29996"
+  },
+  {
+   "file": "h_trade_missing_currency_subtotal.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "52255.45"
+  },
+  {
+   "file": "h_trade_missing_currency_subtotal.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('cotton fabric per metre', Decimal('1'), Decimal('4386.4'), Decimal('4386.40'))",
+    "('whiteboard markers', Decimal('2'), Decimal('1202.93'), Decimal('2405.86'))"
+   ],
+   "predicted_not_in_truth": [
+    "('fabric per metre', Decimal('1'), Decimal('4386.40'), Decimal('4386.40'))",
+    "('markers', Decimal('2'), Decimal('1202.93'), Decimal('2405.86'))"
+   ]
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "BN-2025-81838"
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "124055.76"
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('rice bran oil 5l model 264', Decimal('5'), Decimal('3941.8'), Decimal('19709.00'))",
+    "('ceramic floor tiles', Decimal('5'), Decimal('2172.55'), Decimal('10862.75'))"
+   ],
+   "predicted_not_in_truth": [
+    "('bran oil 5l model 264', Decimal('5'), Decimal('3941.80'), Decimal('19709.00'))",
+    "('floor tiles', Decimal('5'), Decimal('2172.55'), Decimal('10862.75'))"
+   ]
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "BN-2025-52173"
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "152737.63"
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('copper wire 2.5mm model 183', Decimal('40'), Decimal('2907.98'), Decimal('116319.20'))",
+    "('led panel light 40w', Decimal('3'), Decimal('3045.88'), Decimal('9137.64'))"
+   ],
+   "predicted_not_in_truth": [
+    "('wire 2.5mm model 183', Decimal('40'), Decimal('2907.98'), Decimal('116319.20'))",
+    "('panel light 40w', Decimal('3'), Decimal('3045.88'), Decimal('9137.64'))"
+   ]
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "INV-2026-21608"
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "44348.60"
+  },
+  {
+   "file": "h_trade_multi3.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('thermal paper rolls', Decimal('5'), Decimal('2321.79'), Decimal('11608.95'))",
+    "('usb-c charging cable model 247', Decimal('2'), Decimal('3812.34'), Decimal('7624.68'))"
+   ],
+   "predicted_not_in_truth": [
+    "('paper rolls', Decimal('5'), Decimal('2321.79'), Decimal('11608.95'))",
+    "('charging cable model 247', Decimal('2'), Decimal('3812.34'), Decimal('7624.68'))"
+   ]
+  },
+  {
+   "file": "h_trade_longtable.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "SI-2026-80091"
+  },
+  {
+   "file": "h_trade_longtable.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "1304793.45"
+  },
+  {
+   "file": "h_trade_longtable.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('usb-c charging cable', Decimal('3'), Decimal('988.94'), Decimal('2966.82'))",
+    "('toner cartridge black model 822', Decimal('25'), Decimal('820.18'), Decimal('20504.50'))"
+   ],
+   "predicted_not_in_truth": [
+    "('charging cable', Decimal('3'), Decimal('988.94'), Decimal('2966.82'))",
+    "('cartridge black model 822', Decimal('25'), Decimal('820.18'), Decimal('20504.50'))"
+   ]
+  },
+  {
+   "file": "h_trade_scan0__scan_clean.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "INV-2024-40901"
+  },
+  {
+   "file": "h_trade_scan0__scan_clean.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "70100.61"
+  },
+  {
+   "file": "h_trade_scan0__scan_clean.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('steel shelving unit model 976', Decimal('5'), Decimal('3441.95'), Decimal('17209.75'))",
+    "('safety gloves (pair) model 544', Decimal('25'), Decimal('371.52'), Decimal('9288.00'))"
+   ],
+   "predicted_not_in_truth": [
+    "('d7285 steel shelving unit model 976', Decimal('5'), Decimal('3441.95'), Decimal('17209.75'))",
+    "('f7541 safety gloves (pair) model 544', Decimal('25'), Decimal('371.52'), Decimal('9288.00'))"
+   ]
+  },
+  {
+   "file": "h_trade_scan0__scan_noise.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "INV-2024-9817"
+  },
+  {
+   "file": "h_trade_scan0__scan_noise.pdf",
+   "field": "tax",
+   "predicted": "245556",
+   "truth": "2455.56"
+  },
+  {
+   "file": "h_trade_scan0__scan_noise.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "27011.17"
+  },
+  {
+   "file": "h_trade_scan0__scan_noise.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('thermal paper rolls', Decimal('3'), Decimal('1652.78'), Decimal('4958.34'))",
+    "('toner cartridge black model 693', Decimal('3.5'), Decimal('1353.81'), Decimal('4738.34'))"
+   ],
+   "predicted_not_in_truth": [
+    "('a1782 thermal paper rolls', Decimal('3'), Decimal('1652.78'), Decimal('4958.34'))",
+    "('h9149 toner cartridge black model 693', Decimal('3.5'), Decimal('1353.81'), Decimal('4738.34'))"
+   ]
+  },
+  {
+   "file": "h_trade_scan0__scan_rotate.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "A-2026-91761"
+  },
+  {
+   "file": "h_trade_scan0__scan_rotate.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "163148.99"
+  },
+  {
+   "file": "h_trade_scan0__scan_rotate.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('steel shelving unit model 726', Decimal('2'), Decimal('4687.23'), Decimal('9374.46'))",
+    "('packing tape 48mm', Decimal('2'), Decimal('1230.66'), Decimal('2461.32'))"
+   ],
+   "predicted_not_in_truth": [
+    "('e6948 steel shelving unit model 726', Decimal('2'), Decimal('4687.23'), Decimal('9374.46'))",
+    "('e6203 packing tape 48mm', Decimal('2'), Decimal('1230.66'), Decimal('2461.32'))"
+   ]
+  },
+  {
+   "file": "h_trade_scan0__scan_combined.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "A-2026-99021"
+  },
+  {
+   "file": "h_trade_scan0__scan_combined.pdf",
+   "field": "total",
+   "predicted": "None",
+   "truth": "277409.04"
+  },
+  {
+   "file": "h_trade_scan0__scan_combined.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('rice bran oil 5l', Decimal('40'), Decimal('3142.24'), Decimal('125689.60'))",
+    "('safety gloves (pair) model 316', Decimal('12'), Decimal('1817.37'), Decimal('21808.44'))"
+   ],
+   "predicted_not_in_truth": [
+    "('e9893 rice bran oil 5l', Decimal('40'), Decimal('3142.24'), Decimal('125689.60'))",
+    "('a4194 safety gloves (pair) model 316', Decimal('12'), Decimal('1817.37'), Decimal('21808.44'))"
+   ]
+  },
+  {
+   "file": "h_service_single_0.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "SI-2025-42112"
+  },
+  {
+   "file": "h_service_single_0.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('annual maintenance contract for air conditioning units including quarterly inspection visits and replacement of filters', Decimal('10'), Decimal('1879.49'), Decimal('18794.90'))",
+    "('corrugated shipping cartons, double wall, printed two colour logo, flat packed, minimum order bundle', Decimal('40'), Decimal('1336.38'), Decimal('53455.20'))"
+   ],
+   "predicted_not_in_truth": [
+    "('dated', Decimal('20'), Decimal('9'), Decimal('2026'))"
+   ]
+  },
+  {
+   "file": "h_service_single_1.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "BN-2025-2133"
+  },
+  {
+   "file": "h_service_single_1.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('professional consulting services: process review, stakeholder workshops and written recommendations report', Decimal('5'), Decimal('516.59'), Decimal('2582.95'))",
+    "('corrugated shipping cartons, double wall, printed two colour logo, flat packed, minimum order bundle', Decimal('40'), Decimal('2024.53'), Decimal('80981.20'))"
+   ],
+   "predicted_not_in_truth": [
+    "('dated', Decimal('16'), Decimal('6'), Decimal('2026'))"
+   ]
+  },
+  {
+   "file": "h_service_single_2.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "BN-2024-26792"
+  },
+  {
+   "file": "h_service_single_2.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('thermal paper rolls model 305', Decimal('4.5'), Decimal('4573.47'), Decimal('20580.62'))",
+    "('industrial grade stainless steel kitchen preparation table with undershelf and adjustable feet, 180cm', Decimal('3'), Decimal('4117.78'), Decimal('12353.34'))"
+   ],
+   "predicted_not_in_truth": [
+    "('dated', Decimal('17'), Decimal('10'), Decimal('2026'))"
+   ]
+  },
+  {
+   "file": "h_service_credit.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "CN-2025-79657"
+  },
+  {
+   "file": "h_service_credit.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('corrugated shipping cartons, double wall, printed two colour logo, flat packed, minimum order bundle', Decimal('3.5'), Decimal('-16.69'), Decimal('-58.42'))",
+    "('annual maintenance contract for air conditioning units including quarterly inspection visits and replacement of filters', Decimal('40'), Decimal('-1626.2'), Decimal('-65048.00'))"
+   ],
+   "predicted_not_in_truth": [
+    "('dated', Decimal('21'), Decimal('9'), Decimal('2026'))"
+   ]
+  },
+  {
+   "file": "h_service_missing_tax.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "INV-2025-99278"
+  },
+  {
+   "file": "h_service_missing_tax.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('rice bran oil 5l model 339', Decimal('3'), Decimal('939.05'), Decimal('2817.15'))",
+    "('industrial grade stainless steel kitchen preparation table with undershelf and adjustable feet, 180cm', Decimal('3'), Decimal('1388.77'), Decimal('4166.31'))"
+   ],
+   "predicted_not_in_truth": [
+    "('dated', Decimal('29'), Decimal('7'), Decimal('2026'))"
+   ]
+  },
+  {
+   "file": "h_service_missing_customer_date.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "BN-2025-10902"
+  },
+  {
+   "file": "h_service_missing_customer_date.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('network cabling installation per floor, including patch panels, labelling and certification testing', Decimal('40'), Decimal('4417.08'), Decimal('176683.20'))",
+    "('copper wire 2.5mm', Decimal('5'), Decimal('3150.11'), Decimal('15750.55'))"
+   ],
+   "predicted_not_in_truth": []
+  },
+  {
+   "file": "h_service_missing_currency_subtotal.pdf",
+   "field": "invoice_number",
+   "predicted": "None",
+   "truth": "INV-2025-27335"
+  },
+  {
+   "file": "h_service_missing_currency_subtotal.pdf",
+   "field": "line_items",
+   "truth_not_found": [
+    "('safety gloves (pair)', Decimal('10'), Decimal('1259.42'), Decimal('12594.20'))",
+    "('cotton fabric per metre', Decimal('5'), Decimal('2600.38'), Decimal('13001.90'))"
+   ],
+   "predicted_not_in_truth": [
+    "('dated', Decimal('25'), Decimal('3'), Decimal('2026'))"
+   ]
+  }
+ ],
+ "note": "SYNTHETIC documents written by the same author as the extractor; independent in code/vocabulary, not authorship."
+}

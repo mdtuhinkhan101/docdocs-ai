@@ -1,0 +1,376 @@
+{
+  "summary": {
+    "files": 22,
+    "seconds": 31.2,
+    "controls": 10,
+    "controls_processed": 10,
+    "bad_inputs": 12,
+    "bad_handled_as_designed": 12,
+    "bad_rejected_at_upload": 5,
+    "bad_failed_cleanly_with_reason": 5,
+    "unhandled": [],
+    "api_5xx": 0,
+    "stuck": 0
+  },
+  "rows": [
+    {
+      "file": "ok_digital_invoice.pdf",
+      "description": "control: digital PDF invoice",
+      "bytes": 2345,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "cc3b03a9-4d6e-41c4-b8d5-d329c4a8a2e4",
+      "reason": null,
+      "final": "completed",
+      "error_message": null,
+      "http": 202,
+      "outcome": "processed",
+      "handled": true
+    },
+    {
+      "file": "ok_two_invoices.pdf",
+      "description": "control: one PDF with two invoices",
+      "bytes": 4424,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "cf0dbc6c-4106-493e-908d-70bedad95557",
+      "reason": null,
+      "final": "needs_review",
+      "error_message": "2 invoice(s) found, 1 need review",
+      "http": 202,
+      "outcome": "needs_review",
+      "handled": true
+    },
+    {
+      "file": "ok_register.xlsx",
+      "description": "control: Excel register",
+      "bytes": 5137,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "655f1250-8d06-4d4f-a7c7-8de7a6d29bf6",
+      "reason": null,
+      "final": "needs_review",
+      "error_message": "2 invoice(s) found, 1 need review",
+      "http": 202,
+      "outcome": "needs_review",
+      "handled": true
+    },
+    {
+      "file": "ok_table.csv",
+      "description": "control: CSV",
+      "bytes": 118,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "e5fb9997-23a3-4ad0-907b-924b95c67b2a",
+      "reason": null,
+      "final": "needs_review",
+      "error_message": "3 invoice(s) found, 3 need review",
+      "http": 202,
+      "outcome": "needs_review",
+      "handled": true
+    },
+    {
+      "file": "ok_legacy.xls",
+      "description": "control: legacy .xls, several sheets",
+      "bytes": 5632,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "81a5a26c-14b3-4ccd-b4e5-fa14484a1a05",
+      "reason": null,
+      "final": "needs_review",
+      "error_message": "13 invoice(s) found, 6 need review",
+      "http": 202,
+      "outcome": "needs_review",
+      "handled": true
+    },
+    {
+      "file": "ok_scan_clean.png",
+      "description": "control: clean scan, OCR",
+      "bytes": 35722,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "b51045da-bb28-446a-915b-610c83387da1",
+      "reason": null,
+      "final": "completed",
+      "error_message": null,
+      "http": 202,
+      "outcome": "processed",
+      "handled": true
+    },
+    {
+      "file": "ok_scan_noisy.jpg",
+      "description": "control: noisy JPEG scan, OCR",
+      "bytes": 889572,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "852629d4-57ad-4c22-bb2e-4198d716e1c1",
+      "reason": null,
+      "final": "completed",
+      "error_message": null,
+      "http": 202,
+      "outcome": "processed",
+      "handled": true
+    },
+    {
+      "file": "ok_multipage.tiff",
+      "description": "control: 3-page TIFF, OCR",
+      "bytes": 11606496,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "b5c8b538-8535-476d-a652-a20b7925d2cc",
+      "reason": null,
+      "final": "completed",
+      "error_message": null,
+      "http": 202,
+      "outcome": "processed",
+      "handled": true
+    },
+    {
+      "file": "ok_scanned.pdf",
+      "description": "control: scanned PDF, low quality",
+      "bytes": 5827136,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "bb906cc9-2a7c-4d4b-8f4e-29a2482a295e",
+      "reason": null,
+      "final": "completed",
+      "error_message": null,
+      "http": 202,
+      "outcome": "processed",
+      "handled": true
+    },
+    {
+      "file": "ok_upside_down.png",
+      "description": "control: upside-down scan",
+      "bytes": 43443,
+      "allowed": [
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "3ee65917-3578-423b-adf1-921ab694f3bb",
+      "reason": null,
+      "final": "completed",
+      "error_message": null,
+      "http": 202,
+      "outcome": "processed",
+      "handled": true
+    },
+    {
+      "file": "bad_garbage.pdf",
+      "description": "PDF header followed by random bytes",
+      "bytes": 3009,
+      "allowed": [
+        "failed",
+        "rejected"
+      ],
+      "upload": "accepted",
+      "document_id": "4f77196a-e152-4ddf-a39f-9bdbd3f5ed29",
+      "reason": null,
+      "final": "failed",
+      "error_message": "ExtractionError: The PDF is corrupted or cannot be opened",
+      "http": 202,
+      "outcome": "failed",
+      "handled": true
+    },
+    {
+      "file": "bad_password.pdf",
+      "description": "password-protected PDF",
+      "bytes": 1460,
+      "allowed": [
+        "failed",
+        "rejected"
+      ],
+      "upload": "accepted",
+      "document_id": "356263f9-2e1a-4bac-a9f0-60e65225e2fc",
+      "reason": null,
+      "final": "failed",
+      "error_message": "ExtractionError: The PDF is password-protected",
+      "http": 202,
+      "outcome": "failed",
+      "handled": true
+    },
+    {
+      "file": "bad_zero_pages.pdf",
+      "description": "PDF with no pages",
+      "bytes": 150,
+      "allowed": [
+        "failed",
+        "rejected"
+      ],
+      "upload": "accepted",
+      "document_id": "85967c27-7d68-4492-ace4-746c34632962",
+      "reason": null,
+      "final": "failed",
+      "error_message": "ExtractionError: The PDF has no pages",
+      "http": 202,
+      "outcome": "failed",
+      "handled": true
+    },
+    {
+      "file": "bad_corrupt.png",
+      "description": "PNG header + junk",
+      "bytes": 198,
+      "allowed": [
+        "failed",
+        "rejected"
+      ],
+      "upload": "accepted",
+      "document_id": "d22cc040-63e6-4954-840f-088c6303c1c3",
+      "reason": null,
+      "final": "failed",
+      "error_message": "ExtractionError: The image is corrupted, unsupported or too large",
+      "http": 202,
+      "outcome": "failed",
+      "handled": true
+    },
+    {
+      "file": "bad_truncated.xlsx",
+      "description": "half of a valid workbook",
+      "bytes": 3180,
+      "allowed": [
+        "failed",
+        "rejected"
+      ],
+      "upload": "rejected",
+      "document_id": null,
+      "reason": "The XLSX file is corrupted (invalid zip container)",
+      "final": null,
+      "error_message": null,
+      "http": 202,
+      "outcome": "rejected",
+      "handled": true
+    },
+    {
+      "file": "bad_corrupt.xls",
+      "description": "OLE header + zeros",
+      "bytes": 208,
+      "allowed": [
+        "failed",
+        "rejected"
+      ],
+      "upload": "accepted",
+      "document_id": "74ab3f56-a110-4eeb-9df9-e1785da2762c",
+      "reason": null,
+      "final": "failed",
+      "error_message": "ExtractionError: The Excel file is corrupted or cannot be read",
+      "http": 202,
+      "outcome": "failed",
+      "handled": true
+    },
+    {
+      "file": "bad_empty.pdf",
+      "description": "zero-byte file",
+      "bytes": 0,
+      "allowed": [
+        "rejected"
+      ],
+      "upload": "rejected",
+      "document_id": null,
+      "reason": "The file is empty",
+      "final": null,
+      "error_message": null,
+      "http": 202,
+      "outcome": "rejected",
+      "handled": true
+    },
+    {
+      "file": "bad_disguised.pdf",
+      "description": "Windows executable named .pdf",
+      "bytes": 504,
+      "allowed": [
+        "rejected"
+      ],
+      "upload": "rejected",
+      "document_id": null,
+      "reason": "File content does not look like a valid PDF file (wrong or corrupted format)",
+      "final": null,
+      "error_message": null,
+      "http": 202,
+      "outcome": "rejected",
+      "handled": true
+    },
+    {
+      "file": "bad_unsupported.txt",
+      "description": "unsupported extension",
+      "bytes": 32,
+      "allowed": [
+        "rejected"
+      ],
+      "upload": "rejected",
+      "document_id": null,
+      "reason": "Unsupported file type '.txt'. Allowed: .csv, .jpeg, .jpg, .pdf, .png, .tif, .tiff, .xls, .xlsx",
+      "final": null,
+      "error_message": null,
+      "http": 202,
+      "outcome": "rejected",
+      "handled": true
+    },
+    {
+      "file": "bad_zipbomb.xlsx",
+      "description": "zip bomb: 299 KB that unpacks to 300 MB",
+      "bytes": 306331,
+      "allowed": [
+        "rejected"
+      ],
+      "upload": "rejected",
+      "document_id": null,
+      "reason": "The workbook expands suspiciously much when unzipped (possible decompression bomb)",
+      "final": null,
+      "error_message": null,
+      "http": 202,
+      "outcome": "rejected",
+      "handled": true
+    },
+    {
+      "file": "edge_blank_pages.pdf",
+      "description": "two blank pages: no text, not an error",
+      "bytes": 676,
+      "allowed": [
+        "needs_review"
+      ],
+      "upload": "accepted",
+      "document_id": "d3a5400f-bbcf-4f9c-b66a-c3aa8d2a3a65",
+      "reason": null,
+      "final": "needs_review",
+      "error_message": "No text could be extracted from this document; 1 invoice(s) found, 1 need review",
+      "http": 202,
+      "outcome": "needs_review",
+      "handled": true
+    },
+    {
+      "file": "edge_empty_table.csv",
+      "description": "CSV with a header and no rows",
+      "bytes": 26,
+      "allowed": [
+        "needs_review",
+        "processed"
+      ],
+      "upload": "accepted",
+      "document_id": "c8283816-454b-4334-bf34-aa21318fabf4",
+      "reason": null,
+      "final": "needs_review",
+      "error_message": "0 invoice(s) found, 0 need review; no invoice found",
+      "http": 202,
+      "outcome": "needs_review",
+      "handled": true
+    }
+  ]
+}

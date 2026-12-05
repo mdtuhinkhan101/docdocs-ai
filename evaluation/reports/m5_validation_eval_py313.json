@@ -1,0 +1,369 @@
+{
+  "python": "3.13.18",
+  "validation": {
+    "cases": 70,
+    "exact_set_match": 70,
+    "exact_set_match_rate": 1.0,
+    "per_rule": {
+      "ARITH_TOTAL": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "ARITH_LINE_SUM": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "ARITH_LINE_ITEM": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "NEGATIVE_AMOUNT": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "MISSING_REQUIRED": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "DATE_FUTURE": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "DATE_INVALID": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "DATE_AMBIGUOUS": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "CURRENCY_MISSING": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "CURRENCY_UNKNOWN": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "AMOUNT_PRECISION": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "LINE_ITEM_INCOMPLETE": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "per_fault_kind": {
+      "ambiguous_date": {
+        "exact": 2,
+        "total": 2
+      },
+      "bad_currency": {
+        "exact": 2,
+        "total": 2
+      },
+      "clean": {
+        "exact": 33,
+        "total": 33
+      },
+      "future_date": {
+        "exact": 2,
+        "total": 2
+      },
+      "invalid_date": {
+        "exact": 2,
+        "total": 2
+      },
+      "jpy": {
+        "exact": 4,
+        "total": 4
+      },
+      "just_over_tolerance": {
+        "exact": 1,
+        "total": 1
+      },
+      "line_amount": {
+        "exact": 2,
+        "total": 2
+      },
+      "line_incomplete": {
+        "exact": 2,
+        "total": 2
+      },
+      "missing_date": {
+        "exact": 2,
+        "total": 2
+      },
+      "missing_number": {
+        "exact": 2,
+        "total": 2
+      },
+      "missing_supplier": {
+        "exact": 2,
+        "total": 2
+      },
+      "missing_total": {
+        "exact": 2,
+        "total": 2
+      },
+      "negative_total": {
+        "exact": 2,
+        "total": 2
+      },
+      "no_currency": {
+        "exact": 2,
+        "total": 2
+      },
+      "subtotal": {
+        "exact": 2,
+        "total": 2
+      },
+      "tax": {
+        "exact": 2,
+        "total": 2
+      },
+      "total": {
+        "exact": 2,
+        "total": 2
+      },
+      "within_tolerance": {
+        "exact": 2,
+        "total": 2
+      }
+    },
+    "failures": [],
+    "ms_per_invoice": 0.016
+  },
+  "duplicates": {
+    "pairs": 396,
+    "positives": 165,
+    "negatives": 231,
+    "at_default_threshold": {
+      "threshold": 0.6,
+      "tp": 165,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 0.5,
+        "tp": 165,
+        "fp": 66,
+        "fn": 0,
+        "precision": 0.7143,
+        "recall": 1.0
+      },
+      {
+        "threshold": 0.6,
+        "tp": 165,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "threshold": 0.7,
+        "tp": 132,
+        "fp": 0,
+        "fn": 33,
+        "precision": 1.0,
+        "recall": 0.8
+      },
+      {
+        "threshold": 0.8,
+        "tp": 99,
+        "fp": 0,
+        "fn": 66,
+        "precision": 1.0,
+        "recall": 0.6
+      },
+      {
+        "threshold": 0.9,
+        "tp": 99,
+        "fp": 0,
+        "fn": 66,
+        "precision": 1.0,
+        "recall": 0.6
+      }
+    ],
+    "by_pair_kind": {
+      "exact_copy": {
+        "pairs": 33,
+        "flagged": 33,
+        "expected": "flagged"
+      },
+      "format_variant": {
+        "pairs": 33,
+        "flagged": 33,
+        "expected": "flagged"
+      },
+      "no_numbers_different_totals": {
+        "pairs": 33,
+        "flagged": 0,
+        "expected": "not flagged"
+      },
+      "number_missing_on_both": {
+        "pairs": 33,
+        "flagged": 33,
+        "expected": "flagged"
+      },
+      "ocr_number_variant": {
+        "pairs": 33,
+        "flagged": 33,
+        "expected": "flagged"
+      },
+      "same_line_items_everything_else_different": {
+        "pairs": 33,
+        "flagged": 0,
+        "expected": "not flagged"
+      },
+      "same_number_other_supplier": {
+        "pairs": 33,
+        "flagged": 0,
+        "expected": "not flagged"
+      },
+      "same_supplier_other_number_total_date": {
+        "pairs": 33,
+        "flagged": 0,
+        "expected": "not flagged"
+      },
+      "same_supplier_total_date_but_different_number": {
+        "pairs": 33,
+        "flagged": 0,
+        "expected": "not flagged"
+      },
+      "same_total_and_date_other_supplier_and_number": {
+        "pairs": 33,
+        "flagged": 0,
+        "expected": "not flagged"
+      },
+      "supplier_missing_on_one_side": {
+        "pairs": 33,
+        "flagged": 33,
+        "expected": "flagged"
+      },
+      "unrelated_invoices": {
+        "pairs": 33,
+        "flagged": 0,
+        "expected": "not flagged"
+      }
+    },
+    "false_positive_examples": [],
+    "false_negative_examples": []
+  },
+  "cross_document": {
+    "injected_discrepancies": 40,
+    "detected_exactly": 40,
+    "detection_rate": 1.0,
+    "uninjected_pairs": 7,
+    "uninjected_pairs_with_false_findings": 0,
+    "false_findings_on_uninjected_fields": 0,
+    "detected_by_kind": {
+      "line_changed": 3,
+      "tax": 6,
+      "date": 3,
+      "line_removed": 2,
+      "subtotal_total": 10,
+      "line_added": 4,
+      "currency": 12
+    },
+    "missed": [],
+    "multi_invoice_bundles": 10,
+    "bundles_with_all_invoices_correctly_paired": 10,
+    "bundles_with_missing_and_orphan_reported_correctly": 10
+  },
+  "workflow_integration_tests": {
+    "summary_line": "",
+    "exit_code": 0,
+    "tests": {
+      "test_acknowledging_an_issue_updates_status_and_survives_revalidation": "PASSED",
+      "test_ambiguous_date_is_a_warning": "PASSED",
+      "test_arithmetic_error_is_reported_with_sources_and_sets_review_status": "PASSED",
+      "test_clean_invoice_validates_with_no_issues_and_one_history_run": "PASSED",
+      "test_clearing_a_required_field_creates_a_missing_issue": "PASSED",
+      "test_correcting_a_number_removes_a_stale_candidate_suggestion": "PASSED",
+      "test_correction_chain_keeps_every_step": "PASSED",
+      "test_correction_history_is_immutable": "PASSED",
+      "test_correction_that_breaks_arithmetic_flips_status_back_to_needs_review": "PASSED",
+      "test_correction_updates_value_keeps_original_and_records_history": "PASSED",
+      "test_correction_validation_errors_apply_nothing": "PASSED",
+      "test_currency_mismatch_between_documents_is_not_treated_as_equal": "PASSED",
+      "test_duplicate_candidate_found_explained_and_resolved_without_deleting_anything": "PASSED",
+      "test_future_date_warns_but_does_not_reject_or_block_completion": "PASSED",
+      "test_identical_line_items_on_different_invoices_are_not_duplicates": "PASSED",
+      "test_invalid_date_text_becomes_date_invalid": "PASSED",
+      "test_line_sum_and_line_item_errors": "PASSED",
+      "test_missing_required_field_issue": "PASSED",
+      "test_multi_field_and_line_item_correction_in_one_request": "PASSED",
+      "test_new_endpoints_require_the_api_key": "PASSED",
+      "test_pdf_to_excel_verification_with_missing_and_mismatching_records": "PASSED",
+      "test_pdf_to_pdf_verification_reports_field_discrepancies": "PASSED",
+      "test_reason_required_noop_duplicate_and_empty_requests": "PASSED",
+      "test_repeated_identical_lines_inside_one_invoice_are_fine": "PASSED",
+      "test_reprocess_requires_explicit_confirmation_when_corrections_exist": "PASSED",
+      "test_rerun_validation_adds_history_and_old_runs_stay_unchanged": "PASSED",
+      "test_same_number_different_supplier_is_not_flagged": "PASSED",
+      "test_three_documents_and_selection_rules": "PASSED",
+      "test_user_can_come_from_header_when_not_in_body": "PASSED",
+      "test_validation_endpoints_404": "PASSED"
+    },
+    "groups": {
+      "correction": {
+        "passed": 10,
+        "total": 10
+      },
+      "revalidation": {
+        "passed": 5,
+        "total": 5
+      },
+      "duplicates": {
+        "passed": 5,
+        "total": 5
+      },
+      "cross_check": {
+        "passed": 4,
+        "total": 4
+      }
+    }
+  },
+  "disclaimer": "Synthetic data; labels written by the same author as the rules. Not real-world accuracy."
+}

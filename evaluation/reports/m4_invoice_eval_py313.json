@@ -1,0 +1,472 @@
+{
+  "python": "3.13.18",
+  "corpus": {
+    "cases": 23,
+    "invoices": 37,
+    "note": "synthetic text, 3 layouts; not real-world invoices"
+  },
+  "results": [
+    {
+      "name": "rule_based / clean text",
+      "documents": 23,
+      "true_invoices": 37,
+      "predicted_invoices": 37,
+      "segmentation_document_exact": 1.0,
+      "segmentation_invoice_recall": 1.0,
+      "segments_flagged_uncertain": 0,
+      "field_accuracy": 1.0,
+      "field_total": 296,
+      "field_correct": 296,
+      "wrong_with_value": 0,
+      "wrong_missing_or_null": 0,
+      "ungrounded_rejections": 0,
+      "per_field": {
+        "invoice_number": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "invoice_date": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "supplier_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "subtotal": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "tax": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "total": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "currency": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        }
+      },
+      "line_item_precision": 1.0,
+      "line_item_recall": 1.0,
+      "invoice_exact_match": 1.0,
+      "invoices_flagged_for_review": 3,
+      "invoices_with_any_error": 0,
+      "erroneous_invoices_not_flagged": 0,
+      "ms_per_document_mean": 3.56,
+      "ms_per_document_max": 13.07
+    },
+    {
+      "name": "rule_based / OCR-like noise 2% of look-alike characters",
+      "documents": 23,
+      "true_invoices": 37,
+      "predicted_invoices": 37,
+      "segmentation_document_exact": 1.0,
+      "segmentation_invoice_recall": 1.0,
+      "segments_flagged_uncertain": 0,
+      "field_accuracy": 0.9628,
+      "field_total": 296,
+      "field_correct": 285,
+      "wrong_with_value": 4,
+      "wrong_missing_or_null": 7,
+      "ungrounded_rejections": 0,
+      "per_field": {
+        "invoice_number": {
+          "correct": 33,
+          "total": 37,
+          "accuracy": 0.8919
+        },
+        "invoice_date": {
+          "correct": 36,
+          "total": 37,
+          "accuracy": 0.973
+        },
+        "supplier_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 36,
+          "total": 37,
+          "accuracy": 0.973
+        },
+        "subtotal": {
+          "correct": 36,
+          "total": 37,
+          "accuracy": 0.973
+        },
+        "tax": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "total": {
+          "correct": 33,
+          "total": 37,
+          "accuracy": 0.8919
+        },
+        "currency": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        }
+      },
+      "line_item_precision": 0.981,
+      "line_item_recall": 0.9717,
+      "invoice_exact_match": 0.6486,
+      "invoices_flagged_for_review": 9,
+      "invoices_with_any_error": 13,
+      "erroneous_invoices_not_flagged": 6,
+      "ms_per_document_mean": 3.21,
+      "ms_per_document_max": 10.36
+    },
+    {
+      "name": "rule_based / OCR-like noise 5% of look-alike characters",
+      "documents": 23,
+      "true_invoices": 37,
+      "predicted_invoices": 37,
+      "segmentation_document_exact": 1.0,
+      "segmentation_invoice_recall": 1.0,
+      "segments_flagged_uncertain": 0,
+      "field_accuracy": 0.9527,
+      "field_total": 296,
+      "field_correct": 282,
+      "wrong_with_value": 6,
+      "wrong_missing_or_null": 8,
+      "ungrounded_rejections": 0,
+      "per_field": {
+        "invoice_number": {
+          "correct": 32,
+          "total": 37,
+          "accuracy": 0.8649
+        },
+        "invoice_date": {
+          "correct": 36,
+          "total": 37,
+          "accuracy": 0.973
+        },
+        "supplier_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 34,
+          "total": 37,
+          "accuracy": 0.9189
+        },
+        "subtotal": {
+          "correct": 36,
+          "total": 37,
+          "accuracy": 0.973
+        },
+        "tax": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "total": {
+          "correct": 33,
+          "total": 37,
+          "accuracy": 0.8919
+        },
+        "currency": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        }
+      },
+      "line_item_precision": 0.9333,
+      "line_item_recall": 0.9245,
+      "invoice_exact_match": 0.5676,
+      "invoices_flagged_for_review": 11,
+      "invoices_with_any_error": 16,
+      "erroneous_invoices_not_flagged": 7,
+      "ms_per_document_mean": 3.69,
+      "ms_per_document_max": 10.45
+    },
+    {
+      "name": "rule_based / OCR-like noise 10% of look-alike characters",
+      "documents": 23,
+      "true_invoices": 37,
+      "predicted_invoices": 37,
+      "segmentation_document_exact": 1.0,
+      "segmentation_invoice_recall": 1.0,
+      "segments_flagged_uncertain": 0,
+      "field_accuracy": 0.9291,
+      "field_total": 296,
+      "field_correct": 275,
+      "wrong_with_value": 10,
+      "wrong_missing_or_null": 11,
+      "ungrounded_rejections": 0,
+      "per_field": {
+        "invoice_number": {
+          "correct": 27,
+          "total": 37,
+          "accuracy": 0.7297
+        },
+        "invoice_date": {
+          "correct": 35,
+          "total": 37,
+          "accuracy": 0.9459
+        },
+        "supplier_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 34,
+          "total": 37,
+          "accuracy": 0.9189
+        },
+        "subtotal": {
+          "correct": 36,
+          "total": 37,
+          "accuracy": 0.973
+        },
+        "tax": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "total": {
+          "correct": 32,
+          "total": 37,
+          "accuracy": 0.8649
+        },
+        "currency": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        }
+      },
+      "line_item_precision": 0.9135,
+      "line_item_recall": 0.8962,
+      "invoice_exact_match": 0.4054,
+      "invoices_flagged_for_review": 15,
+      "invoices_with_any_error": 22,
+      "erroneous_invoices_not_flagged": 9,
+      "ms_per_document_mean": 3.19,
+      "ms_per_document_max": 10.48
+    },
+    {
+      "name": "mock oracle (returns ground truth; tests grounding only)",
+      "documents": 23,
+      "true_invoices": 37,
+      "predicted_invoices": 37,
+      "segmentation_document_exact": 1.0,
+      "segmentation_invoice_recall": 1.0,
+      "segments_flagged_uncertain": 0,
+      "field_accuracy": 1.0,
+      "field_total": 296,
+      "field_correct": 296,
+      "wrong_with_value": 0,
+      "wrong_missing_or_null": 0,
+      "ungrounded_rejections": 0,
+      "per_field": {
+        "invoice_number": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "invoice_date": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "supplier_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "subtotal": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "tax": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "total": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "currency": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        }
+      },
+      "line_item_precision": 1.0,
+      "line_item_recall": 1.0,
+      "invoice_exact_match": 1.0,
+      "invoices_flagged_for_review": 3,
+      "invoices_with_any_error": 0,
+      "erroneous_invoices_not_flagged": 0,
+      "ms_per_document_mean": 3.48,
+      "ms_per_document_max": 12.55
+    },
+    {
+      "name": "mock hallucinating (3 wrong fields per invoice; tests grounding rejection)",
+      "documents": 23,
+      "true_invoices": 37,
+      "predicted_invoices": 37,
+      "segmentation_document_exact": 1.0,
+      "segmentation_invoice_recall": 1.0,
+      "segments_flagged_uncertain": 0,
+      "field_accuracy": 0.6351,
+      "field_total": 296,
+      "field_correct": 188,
+      "wrong_with_value": 0,
+      "wrong_missing_or_null": 108,
+      "ungrounded_rejections": 111,
+      "per_field": {
+        "invoice_number": {
+          "correct": 2,
+          "total": 37,
+          "accuracy": 0.0541
+        },
+        "invoice_date": {
+          "correct": 1,
+          "total": 37,
+          "accuracy": 0.027
+        },
+        "supplier_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "subtotal": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "tax": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "total": {
+          "correct": 0,
+          "total": 37,
+          "accuracy": 0.0
+        },
+        "currency": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        }
+      },
+      "line_item_precision": 1.0,
+      "line_item_recall": 1.0,
+      "invoice_exact_match": 0.0,
+      "invoices_flagged_for_review": 37,
+      "invoices_with_any_error": 37,
+      "erroneous_invoices_not_flagged": 0,
+      "ms_per_document_mean": 4.01,
+      "ms_per_document_max": 13.97
+    },
+    {
+      "name": "mock failing -> rule_based fallback",
+      "documents": 23,
+      "true_invoices": 37,
+      "predicted_invoices": 37,
+      "segmentation_document_exact": 1.0,
+      "segmentation_invoice_recall": 1.0,
+      "segments_flagged_uncertain": 0,
+      "field_accuracy": 1.0,
+      "field_total": 296,
+      "field_correct": 296,
+      "wrong_with_value": 0,
+      "wrong_missing_or_null": 0,
+      "ungrounded_rejections": 0,
+      "per_field": {
+        "invoice_number": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "invoice_date": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "supplier_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "customer_name": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "subtotal": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "tax": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "total": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        },
+        "currency": {
+          "correct": 37,
+          "total": 37,
+          "accuracy": 1.0
+        }
+      },
+      "line_item_precision": 1.0,
+      "line_item_recall": 1.0,
+      "invoice_exact_match": 1.0,
+      "invoices_flagged_for_review": 37,
+      "invoices_with_any_error": 0,
+      "erroneous_invoices_not_flagged": 0,
+      "ms_per_document_mean": 3.43,
+      "ms_per_document_max": 11.64
+    }
+  ],
+  "scale_300_invoice_bundle": {
+    "pages": 300,
+    "segments_found": 300,
+    "segmentation_seconds": 0.019,
+    "extraction_seconds": 0.58,
+    "starts_correct": true
+  }
+}

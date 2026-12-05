@@ -1,0 +1,397 @@
+{
+ "tag": "m8",
+ "type": "pipeline_benchmark",
+ "synthetic": true,
+ "digital_only": true,
+ "accuracy": {
+  "invoices_in_ground_truth": 795,
+  "invoices_extracted": 795,
+  "matched_by_number": 795,
+  "field_accuracy_pct_on_matched": 100.0,
+  "invoices_all_fields_exact_pct": 100.0,
+  "page_ranges_exact_pct": 100.0,
+  "extra_invoices_not_in_truth": 0
+ },
+ "indexing": {
+  "seconds": 7.54,
+  "status": 200,
+  "result": {
+   "created": 795,
+   "updated": 0,
+   "unchanged": 0,
+   "removed_stale": 0,
+   "embedding_seconds": 0.727,
+   "chunks_embedded": 2232,
+   "remaining": 0
+  },
+  "note": "hashing provider: times the chunking + DB writes, says nothing about semantic quality"
+ },
+ "database": {
+  "row_counts": {
+   "documents": 1,
+   "document_pages": 1000,
+   "invoices": 795,
+   "line_items": 10356,
+   "validation_runs": 795,
+   "validation_issues": 1638,
+   "duplicate_candidates": 0,
+   "invoice_embeddings": 2232,
+   "processing_events": 8
+  },
+  "database_size_mb": 40.5,
+  "page_layout_json_mb": 1.5,
+  "query_timings": {
+   "list invoices (page 1, 25)": {
+    "median_ms": 19.1,
+    "p95_ms": 20.0,
+    "runs": 15
+   },
+   "list invoices filtered by supplier": {
+    "median_ms": 21.0,
+    "p95_ms": 22.0,
+    "runs": 15
+   },
+   "invoice detail with line items": {
+    "median_ms": 6.5,
+    "p95_ms": 7.1,
+    "runs": 15
+   },
+   "keyword search (all words)": {
+    "median_ms": 187.1,
+    "p95_ms": 231.7,
+    "runs": 15
+   },
+   "semantic search (hashing stand-in)": {
+    "median_ms": 20.6,
+    "p95_ms": 24.1,
+    "runs": 15
+   },
+   "hybrid search (hashing stand-in)": {
+    "median_ms": 212.6,
+    "p95_ms": 395.8,
+    "runs": 15
+   },
+   "document page text": {
+    "median_ms": 12.2,
+    "p95_ms": 13.7,
+    "runs": 10
+   }
+  }
+ },
+ "results": {
+  "document_status": "needs_review",
+  "pages": 1000,
+  "pdf_mb": 15.1,
+  "invoices_generated": 795,
+  "invoices_extracted": 795,
+  "invoices_flagged_for_review": 94,
+  "page_errors": null,
+  "failures": []
+ },
+ "timing": {
+  "upload_seconds": 0.21,
+  "processing_seconds": 39.33,
+  "seconds_per_page": 0.0393,
+  "pages_per_second": 25.4,
+  "stage_seconds_from_events": {
+   "text_extraction": 16.14,
+   "segmentation": 0.44,
+   "invoice_extraction": 11.82,
+   "validation": 8.53,
+   "pipeline": 39.32
+  }
+ },
+ "memory": {
+  "baseline_rss_mb_after_import": 223.9,
+  "peak_rss_mb": 435.3,
+  "samples": [
+   [
+    0.3,
+    291
+   ],
+   [
+    1.0,
+    292
+   ],
+   [
+    1.8,
+    292
+   ],
+   [
+    2.6,
+    292
+   ],
+   [
+    3.3,
+    292
+   ],
+   [
+    4.2,
+    292
+   ],
+   [
+    4.9,
+    292
+   ],
+   [
+    5.7,
+    292
+   ],
+   [
+    6.4,
+    292
+   ],
+   [
+    7.2,
+    292
+   ],
+   [
+    8.0,
+    293
+   ],
+   [
+    8.7,
+    293
+   ],
+   [
+    9.5,
+    294
+   ],
+   [
+    10.3,
+    295
+   ],
+   [
+    11.0,
+    297
+   ],
+   [
+    11.8,
+    297
+   ],
+   [
+    12.6,
+    298
+   ],
+   [
+    13.3,
+    298
+   ],
+   [
+    14.1,
+    299
+   ],
+   [
+    14.9,
+    299
+   ],
+   [
+    15.7,
+    302
+   ],
+   [
+    16.4,
+    302
+   ],
+   [
+    17.4,
+    330
+   ],
+   [
+    18.2,
+    332
+   ],
+   [
+    19.0,
+    333
+   ],
+   [
+    19.8,
+    334
+   ],
+   [
+    20.7,
+    336
+   ],
+   [
+    21.5,
+    337
+   ],
+   [
+    22.3,
+    338
+   ],
+   [
+    23.1,
+    339
+   ],
+   [
+    23.9,
+    341
+   ],
+   [
+    24.8,
+    342
+   ],
+   [
+    25.6,
+    343
+   ],
+   [
+    26.4,
+    345
+   ],
+   [
+    27.2,
+    346
+   ],
+   [
+    28.0,
+    347
+   ],
+   [
+    29.1,
+    386
+   ],
+   [
+    30.1,
+    401
+   ],
+   [
+    31.1,
+    402
+   ],
+   [
+    32.2,
+    432
+   ],
+   [
+    33.0,
+    432
+   ],
+   [
+    33.7,
+    432
+   ],
+   [
+    34.5,
+    432
+   ],
+   [
+    35.2,
+    432
+   ],
+   [
+    36.0,
+    432
+   ],
+   [
+    36.7,
+    432
+   ],
+   [
+    37.5,
+    432
+   ],
+   [
+    38.2,
+    432
+   ],
+   [
+    39.0,
+    432
+   ],
+   [
+    39.8,
+    430
+   ],
+   [
+    40.8,
+    419
+   ],
+   [
+    41.8,
+    435
+   ],
+   [
+    42.5,
+    435
+   ],
+   [
+    43.3,
+    435
+   ],
+   [
+    44.0,
+    435
+   ],
+   [
+    44.8,
+    435
+   ],
+   [
+    45.5,
+    435
+   ],
+   [
+    46.3,
+    435
+   ],
+   [
+    47.0,
+    435
+   ],
+   [
+    47.8,
+    435
+   ],
+   [
+    48.6,
+    435
+   ],
+   [
+    49.3,
+    435
+   ],
+   [
+    50.1,
+    435
+   ],
+   [
+    50.8,
+    435
+   ],
+   [
+    51.6,
+    435
+   ],
+   [
+    52.3,
+    435
+   ],
+   [
+    53.1,
+    435
+   ],
+   [
+    53.9,
+    435
+   ],
+   [
+    54.7,
+    435
+   ],
+   [
+    55.5,
+    435
+   ]
+  ]
+ },
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+  "cpus": 2,
+  "seed": 20261202,
+  "embedding_provider_during_indexing": "hashing"
+ }
+}
