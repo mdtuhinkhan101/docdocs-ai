@@ -1,0 +1,33 @@
+PASS dashboard total matches API
+PASS dashboard failed count matches API
+PASS dashboard rendered
+PASS failed document shows error info
+PASS search narrows the list
+PASS status filter works
+PASS unsupported file is refused with feedback
+PASS uploaded document processed by the real worker
+PASS page-level extracted text shown
+PASS clean document has no errors
+PASS AI-extracted badge visible
+PASS validation error shown
+PASS save disabled until a reason is given
+PASS corrected value flagged and AI value kept
+PASS correction recorded in history
+PASS revalidation triggered
+PASS acknowledged issue leaves the open list
+PASS duplicate decision stored and shown
+PASS field-level mismatch reported
+PASS keyword results with relevance
+PASS semantic 503 shows an understandable message
+PASS keyword search continues after the 503
+PASS services listed healthy
+PASS no horizontal page overflow on tablet /
+PASS no horizontal page overflow on tablet /documents
+PASS no horizontal page overflow on tablet /invoices
+PASS key absent from every browser request
+PASS key absent from page HTML
+PASS key absent from every JS bundle
+PASS no X-API-Key header sent by the browser
+PASS no uncaught browser errors
+
+31 passed, 0 failed
